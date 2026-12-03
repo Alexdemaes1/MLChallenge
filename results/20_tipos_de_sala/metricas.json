@@ -1,0 +1,86 @@
+{
+  "salas": 237,
+  "variables": 24,
+  "k": 4,
+  "silueta": 0.1329474612252644,
+  "estabilidad": 0.6135004486284542,
+  "tamanos": {
+    "Plataformeo ligero": 101,
+    "Combate": 79,
+    "Banco / descanso": 49,
+    "Jefe / arena": 8
+  },
+  "ari_sin_jugador": {
+    "P02": 0.7069631224293872,
+    "P03": 0.5907424334396363,
+    "P04": 0.9897814256674314,
+    "P05": 0.4661313251446951,
+    "P06": 0.665536830664048
+  },
+  "seleccion_k": [
+    {
+      "k": 2,
+      "silueta": 0.2032,
+      "calinski_harabasz": 42.821,
+      "davies_bouldin": 1.9984,
+      "tipo_menor": 67,
+      "estabilidad": NaN
+    },
+    {
+      "k": 3,
+      "silueta": 0.2074,
+      "calinski_harabasz": 38.6879,
+      "davies_bouldin": 1.5859,
+      "tipo_menor": 8,
+      "estabilidad": 0.8382
+    },
+    {
+      "k": 4,
+      "silueta": 0.1329,
+      "calinski_harabasz": 34.8836,
+      "davies_bouldin": 2.01,
+      "tipo_menor": 8,
+      "estabilidad": 0.6135
+    },
+    {
+      "k": 5,
+      "silueta": 0.1301,
+      "calinski_harabasz": 32.2637,
+      "davies_bouldin": 1.8918,
+      "tipo_menor": 8,
+      "estabilidad": 0.4734
+    },
+    {
+      "k": 6,
+      "silueta": 0.1563,
+      "calinski_harabasz": 31.3384,
+      "davies_bouldin": 1.5837,
+      "tipo_menor": 3,
+      "estabilidad": 0.5649
+    },
+    {
+      "k": 7,
+      "silueta": 0.1342,
+      "calinski_harabasz": 29.9922,
+      "davies_bouldin": 1.6359,
+      "tipo_menor": 3,
+      "estabilidad": 0.5489
+    },
+    {
+      "k": 8,
+      "silueta": 0.1561,
+      "calinski_harabasz": 28.2579,
+      "davies_bouldin": 1.4591,
+      "tipo_menor": 2,
+      "estabilidad": 0.513
+    },
+    {
+      "k": 9,
+      "silueta": 0.1694,
+      "calinski_harabasz": 29.5532,
+      "davies_bouldin": 1.3644,
+      "tipo_menor": 2,
+      "estabilidad": 0.5858
+    }
+  ]
+}
