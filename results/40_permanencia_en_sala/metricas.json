@@ -1,0 +1,45 @@
+{
+  "visitas": 2763,
+  "variables": 57,
+  "censura": 0.08469055374592838,
+  "mejor_lopo": "RSF sin regularizar (depth=None, leaf=3)",
+  "modelo_final": "RSF sin regularizar (200 árboles)",
+  "c_index_lopo": [
+    {
+      "modelo": "RF MLpedia (solo salidas por puerta)",
+      "P02": 0.656,
+      "P03": 0.6544,
+      "P04": 0.6308,
+      "P05": 0.6621,
+      "P06": 0.6318,
+      "media_lopo": 0.647
+    },
+    {
+      "modelo": "Cox (alpha=0.1)",
+      "P02": 0.6519,
+      "P03": 0.6468,
+      "P04": 0.5641,
+      "P05": 0.6067,
+      "P06": 0.6012,
+      "media_lopo": 0.6141
+    },
+    {
+      "modelo": "RSF regularizado (depth=8, leaf=15)",
+      "P02": 0.6675,
+      "P03": 0.6707,
+      "P04": 0.6154,
+      "P05": 0.6789,
+      "P06": 0.6319,
+      "media_lopo": 0.6529
+    },
+    {
+      "modelo": "RSF sin regularizar (depth=None, leaf=3)",
+      "P02": 0.6938,
+      "P03": 0.6894,
+      "P04": 0.6923,
+      "P05": 0.6913,
+      "P06": 0.6487,
+      "media_lopo": 0.6831
+    }
+  ]
+}

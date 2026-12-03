@@ -1,0 +1,5 @@
+modelo,P02,P03,P04,P05,P06,media_lopo
+RF MLpedia (solo salidas por puerta),0.656,0.6544,0.6308,0.6621,0.6318,0.647
+Cox (alpha=0.1),0.6519,0.6468,0.5641,0.6067,0.6012,0.6141
+"RSF regularizado (depth=8, leaf=15)",0.6675,0.6707,0.6154,0.6789,0.6319,0.6529
+"RSF sin regularizar (depth=None, leaf=3)",0.6938,0.6894,0.6923,0.6913,0.6487,0.6831
