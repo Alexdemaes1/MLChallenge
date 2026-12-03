@@ -1,0 +1,65 @@
+{
+  "ventanas": 4918,
+  "k": 5,
+  "silueta": 0.23273580877496491,
+  "estabilidad": 0.9520054357195707,
+  "ari_sin_jugador": {
+    "P01": 0.9925691252163952,
+    "P02": 0.963193242276777,
+    "P03": 0.9276694695720726,
+    "P04": 0.9962794463288859,
+    "P05": 0.5113477546264474,
+    "P06": 0.6705347809741694
+  },
+  "seleccion_k": [
+    {
+      "k": 2,
+      "silueta": 0.2246,
+      "davies_bouldin": 1.6358,
+      "estabilidad": 0.9912,
+      "grupo_menor": 2401
+    },
+    {
+      "k": 3,
+      "silueta": 0.2012,
+      "davies_bouldin": 1.6727,
+      "estabilidad": 0.9777,
+      "grupo_menor": 1180
+    },
+    {
+      "k": 4,
+      "silueta": 0.2245,
+      "davies_bouldin": 1.5007,
+      "estabilidad": 0.8723,
+      "grupo_menor": 539
+    },
+    {
+      "k": 5,
+      "silueta": 0.2327,
+      "davies_bouldin": 1.3776,
+      "estabilidad": 0.952,
+      "grupo_menor": 422
+    },
+    {
+      "k": 6,
+      "silueta": 0.2128,
+      "davies_bouldin": 1.4147,
+      "estabilidad": 0.955,
+      "grupo_menor": 482
+    },
+    {
+      "k": 7,
+      "silueta": 0.1994,
+      "davies_bouldin": 1.3315,
+      "estabilidad": 0.9004,
+      "grupo_menor": 425
+    },
+    {
+      "k": 8,
+      "silueta": 0.1901,
+      "davies_bouldin": 1.3582,
+      "estabilidad": 0.9308,
+      "grupo_menor": 314
+    }
+  ]
+}
