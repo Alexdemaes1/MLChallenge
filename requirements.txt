@@ -1,0 +1,29 @@
+# Entorno de los notebooks y de la pipeline. Probado en Google Colab (Python 3.13).
+# Las versiones fijadas son las que imprime el notebook 30 en su ejecución: no cambiarlas
+# sin comprobar que las cifras de los notebooks 20, 30 y 40 salen iguales.
+
+# Datos
+numpy
+pandas==2.2.3
+pyarrow
+gdown>=5                 # solo para la ETL (00), si la carpeta del Drive no está montada
+
+# Modelos
+scikit-learn==1.6.1
+scipy
+threadpoolctl
+xgboost==3.4.1
+lightgbm==4.6.0
+catboost==1.2.10
+scikit-survival          # experimento 40 (Random Survival Forest, Cox)
+
+# Gráficos
+matplotlib
+seaborn
+
+# Notebooks
+jupyter
+ipykernel
+
+# Opcional: solo la sección 5 del notebook 30 (búsqueda con AutoGluon). La pipeline no lo usa.
+# autogluon.tabular[lightgbm,catboost,xgboost]==1.6.3

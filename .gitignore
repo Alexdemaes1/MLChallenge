@@ -1,0 +1,20 @@
+# Datos: se descargan o se generan con la ETL (ver data/README.md)
+data/*
+!data/README.md
+
+# Salidas regenerables de la pipeline
+models/*
+!models/.gitkeep
+results/*/predicciones*.csv
+
+# Python y Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+AutogluonModels/
+.venv/
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
