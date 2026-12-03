@@ -1,12 +1,12 @@
 """Pipeline de HKTelemetry: el análisis de los notebooks como proceso estándar.
 
-Uso: python -m pipeline.cli {download|build|train|predict} ...
+Uso: python -m pipeline.cli {build|train|predict} ...
 
   build                               construye las tablas de los experimentos 10 y 20
   train {10,20,40}                    entrena el modelo del experimento y guarda modelo y métricas
   predict {10,20,40} [--entrada T]    predice con el modelo guardado sobre una tabla
 
-El experimento 30 solo está como notebook: necesita el catálogo de salas de su autor.
+Los datos vienen con el repositorio (data/). El experimento 30 solo está como notebook.
 """
 import argparse
 import sys
@@ -106,7 +106,6 @@ def main(argv=None):
     parser = argparse.ArgumentParser(prog="pipeline", description=__doc__.splitlines()[0],
                                      formatter_class=argparse.RawDescriptionHelpFormatter, epilog=__doc__)
     sub = parser.add_subparsers(dest="orden", required=True)
-    sub.add_parser("download", help="descarga los datos procesados publicados")
     sub.add_parser("build", help="construye las tablas de los experimentos 10 y 20")
     p = sub.add_parser("train", help="entrena el modelo de un experimento")
     p.add_argument("experimento", choices=EXPERIMENTOS)
@@ -118,9 +117,6 @@ def main(argv=None):
     p.add_argument("--todas", action="store_true", help="[10] predice también las ventanas sin enemigos vivos")
     args = parser.parse_args(argv)
 
-    if args.orden == "download":
-        raise SystemExit("La descarga se activará cuando se publique la release de datos. "
-                         "Mientras tanto, coloca data/ como indica data/README.md.")
     {"build": build, "train": train, "predict": predict}[args.orden](args)
 
 

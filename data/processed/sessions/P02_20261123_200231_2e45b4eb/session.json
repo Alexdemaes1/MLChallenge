@@ -1,0 +1,178 @@
+{
+  "schema_version": 3,
+  "mod_version": "1.0.1",
+  "session_id": "P02_20261123_200231_2e45b4eb",
+  "launch_id": "0fd792e4-53ef-48ac-85a1-e92e64d03879",
+  "player_id": "P02",
+  "identity": {
+    "player_id": "P02",
+    "source": "steam_active_user",
+    "steam_name": "P02",
+    "steam_id64": "P02",
+    "steam_account_id": "P02"
+  },
+  "experience": {
+    "achievements_total": 63,
+    "achievements_unlocked": [],
+    "achievements_source": "platform",
+    "steam_playtime_min": null,
+    "steam_playtime_source": null,
+    "steam_accounts": 0,
+    "saves": [
+      {
+        "slot": 1,
+        "play_time_s": 248515.875,
+        "completion": 110.0,
+        "unlocked_completion_rate": true,
+        "permadeath_mode": 0,
+        "boss_rush_mode": false,
+        "map_zone": "GODSEEKER_WASTE",
+        "max_health": 9
+      },
+      {
+        "slot": 2,
+        "play_time_s": 4744.751,
+        "completion": 6.0,
+        "unlocked_completion_rate": false,
+        "permadeath_mode": 0,
+        "boss_rush_mode": false,
+        "map_zone": "TOWN",
+        "max_health": 5
+      }
+    ]
+  },
+  "game": {
+    "api_version": "1.5.78.11833-77",
+    "unity_version": "2020.2.2f1",
+    "build_branch": "trunk",
+    "build_revision": "11833",
+    "save_version": "1.5.78.11833",
+    "platform": "WindowsPlayer",
+    "other_mods": []
+  },
+  "save": {
+    "slot": 3,
+    "file_sha256": "10c1930e46cfb8bf99e16aaa220e9d28c61ca507e5c0dee70cb310f2e1ddeec3",
+    "start_kind": "load"
+  },
+  "display": {
+    "width": 1920,
+    "height": 1080,
+    "fullscreen_mode": "FullScreenWindow",
+    "refresh_rate": 60,
+    "vsync": 0,
+    "target_fps": 400
+  },
+  "settings": {
+    "sample_hz": 60,
+    "auto_upload": true,
+    "hide_hud": false,
+    "debug": false
+  },
+  "start_utc": "2026-11-23T20:02:31.9468539Z",
+  "end": {
+    "utc": "2026-11-23T21:47:35.4299042Z",
+    "reason": "quit_menu",
+    "t_game": 2966.1228014631197,
+    "t_real": 6303.4830795
+  },
+  "progress_start": {
+    "nailDamage": 5,
+    "nailSmithUpgrades": 0,
+    "maxHealth": 5,
+    "maxHealthBase": 5,
+    "heartPieces": 0,
+    "maxMP": 99,
+    "MPReserveMax": 0,
+    "vesselFragments": 0,
+    "fireballLevel": 0,
+    "quakeLevel": 0,
+    "screamLevel": 0,
+    "hasNailArt": false,
+    "hasCyclone": false,
+    "hasDashSlash": false,
+    "hasUpwardSlash": false,
+    "hasDreamNail": false,
+    "hasDash": false,
+    "hasWalljump": false,
+    "hasSuperDash": false,
+    "hasShadowDash": false,
+    "hasAcidArmour": false,
+    "hasDoubleJump": false,
+    "hasKingsBrand": false,
+    "charmSlots": 3,
+    "charmsOwned": 1,
+    "charms_got": [
+      6
+    ],
+    "equippedCharms": [
+      6
+    ],
+    "geo": 78,
+    "completionPercentage": 1.0,
+    "playTime": 540.5176,
+    "permadeathMode": 0,
+    "bossRushMode": false,
+    "mapZone": "TOWN",
+    "respawnScene": "Town",
+    "version": "1.5.78.11833"
+  },
+  "progress_end": {
+    "nailDamage": 5,
+    "nailSmithUpgrades": 0,
+    "maxHealth": 5,
+    "maxHealthBase": 5,
+    "heartPieces": 0,
+    "maxMP": 99,
+    "MPReserveMax": 0,
+    "vesselFragments": 0,
+    "fireballLevel": 1,
+    "quakeLevel": 0,
+    "screamLevel": 0,
+    "hasNailArt": false,
+    "hasCyclone": false,
+    "hasDashSlash": false,
+    "hasUpwardSlash": false,
+    "hasDreamNail": false,
+    "hasDash": true,
+    "hasWalljump": false,
+    "hasSuperDash": false,
+    "hasShadowDash": false,
+    "hasAcidArmour": false,
+    "hasDoubleJump": false,
+    "hasKingsBrand": false,
+    "charmSlots": 3,
+    "charmsOwned": 3,
+    "charms_got": [
+      2,
+      6,
+      20
+    ],
+    "equippedCharms": [
+      20,
+      2
+    ],
+    "geo": 744,
+    "completionPercentage": 8.0,
+    "playTime": 3506.63867,
+    "permadeathMode": 0,
+    "bossRushMode": false,
+    "mapZone": "GREEN_PATH",
+    "respawnScene": "Fungus1_31",
+    "version": "1.5.78.11833"
+  },
+  "counters": {
+    "events": 13338,
+    "hook_errors": 0,
+    "pd_suppressed": {
+      "MPCharge": 19
+    },
+    "pd_unknown_fields": 2,
+    "dropped_events": 0,
+    "dropped_frames": 0,
+    "dropped_inputs": 0,
+    "frames": 376602,
+    "inputs": 26095,
+    "write_errors": 0
+  }
+}

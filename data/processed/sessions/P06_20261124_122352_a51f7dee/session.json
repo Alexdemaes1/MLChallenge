@@ -1,0 +1,211 @@
+{
+  "schema_version": 3,
+  "mod_version": "1.0.1",
+  "session_id": "P06_20261124_122352_a51f7dee",
+  "launch_id": "9f76c718-bca8-41a3-bd16-5c5bd16931c9",
+  "player_id": "P06",
+  "identity": {
+    "player_id": "P06",
+    "source": "install_id",
+    "steam_name": "P06",
+    "steam_id64": "P06",
+    "steam_account_id": "P06"
+  },
+  "experience": {
+    "achievements_total": 63,
+    "achievements_unlocked": [
+      "PROTECTED",
+      "CHARMED",
+      "ENCHANTED",
+      "SOULFUL",
+      "FK_DEFEAT",
+      "HORNET_1",
+      "HORNET_2",
+      "SOUL_MASTER_DEFEAT",
+      "BROKEN_VESSEL",
+      "DREAM_BROKEN_VESSEL",
+      "DUNG_DEFENDER",
+      "MANTIS_LORDS",
+      "ATTUNEMENT",
+      "GRUBFRIEND",
+      "STAG_STATION_HALF",
+      "TEACHER",
+      "WATCHER",
+      "BEAST",
+      "MAP",
+      "COLOSSEUM_1",
+      "ENDING_A"
+    ],
+    "achievements_source": "platform",
+    "steam_playtime_min": null,
+    "saves": [
+      {
+        "slot": 1,
+        "play_time_s": 88205.0,
+        "completion": 75.0,
+        "unlocked_completion_rate": true,
+        "permadeath_mode": 0,
+        "boss_rush_mode": false,
+        "map_zone": "FINAL_BOSS",
+        "max_health": 7
+      },
+      {
+        "slot": 2,
+        "play_time_s": 7217.02246,
+        "completion": 12.0,
+        "unlocked_completion_rate": false,
+        "permadeath_mode": 0,
+        "boss_rush_mode": false,
+        "map_zone": "QUEENS_STATION",
+        "max_health": 5
+      }
+    ]
+  },
+  "game": {
+    "api_version": "1.5.78.11833-77",
+    "unity_version": "2020.2.2f1",
+    "build_branch": "trunk",
+    "build_revision": "11833",
+    "save_version": "1.5.78.11833",
+    "platform": "WindowsPlayer",
+    "other_mods": []
+  },
+  "save": {
+    "slot": 2,
+    "file_sha256": "207741db2853465e4549dfb8930d417ce34e0b55c7f86bcbca1d77e4183e4113",
+    "start_kind": "load"
+  },
+  "display": {
+    "width": 1280,
+    "height": 720,
+    "fullscreen_mode": "ExclusiveFullScreen",
+    "refresh_rate": 90,
+    "vsync": 0,
+    "target_fps": -1
+  },
+  "settings": {
+    "sample_hz": 60,
+    "auto_upload": true,
+    "hide_hud": false,
+    "debug": false
+  },
+  "start_utc": "2026-11-24T12:23:52.3386657Z",
+  "end": {
+    "utc": "2026-11-24T12:55:40.4369419Z",
+    "reason": "quit_menu",
+    "t_game": 1738.1556054339744,
+    "t_real": 1908.096171
+  },
+  "progress_start": {
+    "nailDamage": 5,
+    "nailSmithUpgrades": 0,
+    "maxHealth": 5,
+    "maxHealthBase": 5,
+    "heartPieces": 1,
+    "maxMP": 99,
+    "MPReserveMax": 0,
+    "vesselFragments": 0,
+    "fireballLevel": 1,
+    "quakeLevel": 0,
+    "screamLevel": 0,
+    "hasNailArt": false,
+    "hasCyclone": false,
+    "hasDashSlash": false,
+    "hasUpwardSlash": false,
+    "hasDreamNail": false,
+    "hasDash": true,
+    "hasWalljump": false,
+    "hasSuperDash": false,
+    "hasShadowDash": false,
+    "hasAcidArmour": false,
+    "hasDoubleJump": false,
+    "hasKingsBrand": false,
+    "charmSlots": 4,
+    "charmsOwned": 6,
+    "charms_got": [
+      1,
+      2,
+      6,
+      12,
+      19,
+      20
+    ],
+    "equippedCharms": [
+      19,
+      1
+    ],
+    "geo": 493,
+    "completionPercentage": 12.0,
+    "playTime": 7217.02246,
+    "permadeathMode": 0,
+    "bossRushMode": false,
+    "mapZone": "QUEENS_STATION",
+    "respawnScene": "Fungus2_02",
+    "version": "1.5.78.11833"
+  },
+  "progress_end": {
+    "nailDamage": 5,
+    "nailSmithUpgrades": 0,
+    "maxHealth": 5,
+    "maxHealthBase": 5,
+    "heartPieces": 1,
+    "maxMP": 99,
+    "MPReserveMax": 0,
+    "vesselFragments": 0,
+    "fireballLevel": 1,
+    "quakeLevel": 0,
+    "screamLevel": 0,
+    "hasNailArt": false,
+    "hasCyclone": false,
+    "hasDashSlash": false,
+    "hasUpwardSlash": false,
+    "hasDreamNail": false,
+    "hasDash": true,
+    "hasWalljump": false,
+    "hasSuperDash": false,
+    "hasShadowDash": false,
+    "hasAcidArmour": false,
+    "hasDoubleJump": false,
+    "hasKingsBrand": false,
+    "charmSlots": 5,
+    "charmsOwned": 7,
+    "charms_got": [
+      1,
+      2,
+      6,
+      12,
+      19,
+      20,
+      31
+    ],
+    "equippedCharms": [
+      19,
+      1,
+      2
+    ],
+    "geo": 1022,
+    "completionPercentage": 13.0,
+    "playTime": 8955.177,
+    "permadeathMode": 0,
+    "bossRushMode": false,
+    "mapZone": "WASTES",
+    "respawnScene": "Fungus2_13",
+    "version": "1.5.78.11833"
+  },
+  "counters": {
+    "events": 6929,
+    "hook_errors": 0,
+    "pd_suppressed": {
+      "journalEntriesCompleted": 157,
+      "MPCharge": 20,
+      "geo": 3
+    },
+    "pd_unknown_fields": 2,
+    "dropped_events": 0,
+    "dropped_frames": 0,
+    "dropped_inputs": 0,
+    "frames": 113532,
+    "inputs": 15566,
+    "write_errors": 0
+  }
+}

@@ -1,0 +1,25 @@
+paso,regla,afectadas,unidad,acción
+extracción,sesiones en bruto,45,sesiones,
+extracción,sesiones de prueba,9,sesiones,fuera
+extracción,sesiones incompletas o dañadas,0,sesiones,fuera
+extracción,sesiones duplicadas,0,sesiones,fuera
+extracción,trozos renombrados (.zip de Drive),45,ficheros,corregido
+extracción,sesiones usables,36,sesiones,
+corrección,enemy_spawn de entrada reasignados a su visita y sala,13683,eventos,"de 13,683 sin visita"
+exclusión,colab: salida no registrada por el jugador,45,visitas,"visita incompleta (menú, fin de sesión, carga)"
+exclusión,colab: escena sin juego,60,visitas,escena sin juego
+exclusión,colab: duración 0,0,visitas,duración 0
+exclusión,paso instantáneo,3,visitas,paso instantáneo (< 1 s)
+exclusión,inconsistente,3,visitas,salida por muerte sin muerte registrada
+exclusión,AFK,4,visitas,AFK (jugador inactivo)
+exclusión,control bajo,202,visitas,"control bajo (< 30%: tiendas, diálogos, bancos)"
+corrección,dispositivo de entrada vacío,112,visitas,relleno con el de la sesión o del jugador
+corrección,tasas infinitas,0,valores,pasan a NaN
+catálogo,enemigos con vida centinela,10,enemigos,fuera de recuentos y vida total
+catálogo,enemigos con vida 0 o desconocida,1,enemigos,"cuentan, sin vida"
+catálogo,escenas no jugables,2,salas,valida_catalogo = False
+catálogo,salas sin frames de juego,2,salas,tamaño vacío
+catálogo,peligros sin ninguna observación,2,columnas,"has_lava, has_pit"
+catálogo,catálogo reconstruido con scene_features.py,339,salas,"36 sesiones usables; el zip traía 329 salas y 1,565 visitas observadas (ahora 2,768)"
+catálogo,visitas válidas con observaciones de otros jugadores,2210,visitas,88% de las válidas; el resto queda vacío
+resultado,visitas válidas finales,2515,visitas,"de 2,832 visitas"

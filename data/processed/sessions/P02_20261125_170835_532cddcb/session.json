@@ -1,0 +1,201 @@
+{
+  "schema_version": 3,
+  "mod_version": "1.0.1",
+  "session_id": "P02_20261125_170835_532cddcb",
+  "launch_id": "8e2dc56e-3209-4ea2-88e4-94a184a7ee97",
+  "player_id": "P02",
+  "identity": {
+    "player_id": "P02",
+    "source": "steam_active_user",
+    "steam_name": "P02",
+    "steam_id64": "P02",
+    "steam_account_id": "P02"
+  },
+  "experience": {
+    "achievements_total": 63,
+    "achievements_unlocked": [
+      "CHARMED",
+      "FK_DEFEAT",
+      "HORNET_1"
+    ],
+    "achievements_source": "platform",
+    "steam_playtime_min": 118,
+    "steam_playtime_source": "active_user",
+    "steam_accounts": 1,
+    "saves": [
+      {
+        "slot": 1,
+        "play_time_s": 248515.875,
+        "completion": 110.0,
+        "unlocked_completion_rate": true,
+        "permadeath_mode": 0,
+        "boss_rush_mode": false,
+        "map_zone": "GODSEEKER_WASTE",
+        "max_health": 9
+      },
+      {
+        "slot": 2,
+        "play_time_s": 4744.751,
+        "completion": 6.0,
+        "unlocked_completion_rate": false,
+        "permadeath_mode": 0,
+        "boss_rush_mode": false,
+        "map_zone": "TOWN",
+        "max_health": 5
+      },
+      {
+        "slot": 3,
+        "play_time_s": 3506.63867,
+        "completion": 8.0,
+        "unlocked_completion_rate": false,
+        "permadeath_mode": 0,
+        "boss_rush_mode": false,
+        "map_zone": "GREEN_PATH",
+        "max_health": 5
+      }
+    ]
+  },
+  "game": {
+    "api_version": "1.5.78.11833-77",
+    "unity_version": "2020.2.2f1",
+    "build_branch": "trunk",
+    "build_revision": "11833",
+    "save_version": "1.5.78.11833",
+    "platform": "WindowsPlayer",
+    "other_mods": []
+  },
+  "save": {
+    "slot": 3,
+    "file_sha256": "4a51a262250cb586fc7b6891cfecad9338d353eac8bd40ee089a9951283dd7d3",
+    "start_kind": "load"
+  },
+  "display": {
+    "width": 1920,
+    "height": 1080,
+    "fullscreen_mode": "FullScreenWindow",
+    "refresh_rate": 60,
+    "vsync": 0,
+    "target_fps": 400
+  },
+  "settings": {
+    "sample_hz": 60,
+    "auto_upload": true,
+    "hide_hud": false,
+    "debug": false
+  },
+  "start_utc": "2026-11-25T17:08:35.7121924Z",
+  "end": {
+    "utc": "2026-11-25T18:21:52.1746445Z",
+    "reason": "quit_menu",
+    "t_game": 4067.7383569814265,
+    "t_real": 4396.8066787
+  },
+  "progress_start": {
+    "nailDamage": 5,
+    "nailSmithUpgrades": 0,
+    "maxHealth": 5,
+    "maxHealthBase": 5,
+    "heartPieces": 0,
+    "maxMP": 99,
+    "MPReserveMax": 0,
+    "vesselFragments": 0,
+    "fireballLevel": 1,
+    "quakeLevel": 0,
+    "screamLevel": 0,
+    "hasNailArt": false,
+    "hasCyclone": false,
+    "hasDashSlash": false,
+    "hasUpwardSlash": false,
+    "hasDreamNail": false,
+    "hasDash": true,
+    "hasWalljump": false,
+    "hasSuperDash": false,
+    "hasShadowDash": false,
+    "hasAcidArmour": false,
+    "hasDoubleJump": false,
+    "hasKingsBrand": false,
+    "charmSlots": 3,
+    "charmsOwned": 3,
+    "charms_got": [
+      2,
+      6,
+      20
+    ],
+    "equippedCharms": [
+      20,
+      2
+    ],
+    "geo": 744,
+    "completionPercentage": 8.0,
+    "playTime": 3519.303,
+    "permadeathMode": 0,
+    "bossRushMode": false,
+    "mapZone": "GREEN_PATH",
+    "respawnScene": "Fungus1_31",
+    "version": "1.5.78.11833"
+  },
+  "progress_end": {
+    "nailDamage": 5,
+    "nailSmithUpgrades": 0,
+    "maxHealth": 5,
+    "maxHealthBase": 5,
+    "heartPieces": 1,
+    "maxMP": 66,
+    "MPReserveMax": 0,
+    "vesselFragments": 0,
+    "fireballLevel": 1,
+    "quakeLevel": 0,
+    "screamLevel": 0,
+    "hasNailArt": false,
+    "hasCyclone": false,
+    "hasDashSlash": false,
+    "hasUpwardSlash": false,
+    "hasDreamNail": false,
+    "hasDash": true,
+    "hasWalljump": true,
+    "hasSuperDash": false,
+    "hasShadowDash": false,
+    "hasAcidArmour": false,
+    "hasDoubleJump": false,
+    "hasKingsBrand": false,
+    "charmSlots": 4,
+    "charmsOwned": 6,
+    "charms_got": [
+      2,
+      5,
+      6,
+      12,
+      20,
+      31
+    ],
+    "equippedCharms": [
+      20,
+      2,
+      6
+    ],
+    "geo": 0,
+    "completionPercentage": 13.0,
+    "playTime": 7587.03857,
+    "permadeathMode": 0,
+    "bossRushMode": false,
+    "mapZone": "WASTES",
+    "respawnScene": "Fungus2_13",
+    "version": "1.5.78.11833"
+  },
+  "counters": {
+    "events": 15359,
+    "hook_errors": 0,
+    "pd_suppressed": {
+      "MPCharge": 38,
+      "journalEntriesCompleted": 118,
+      "geo": 3
+    },
+    "pd_unknown_fields": 2,
+    "dropped_events": 0,
+    "dropped_frames": 0,
+    "dropped_inputs": 0,
+    "frames": 261510,
+    "inputs": 35318,
+    "write_errors": 0
+  }
+}

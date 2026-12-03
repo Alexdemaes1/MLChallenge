@@ -1,6 +1,8 @@
-# Datos: se descargan o se generan con la ETL (ver data/README.md)
+# Datos: solo se versiona la copia fija anonimizada (ver data/README.md)
 data/*
 !data/README.md
+!data/processed/
+!data/corte_A/
 
 # Salidas regenerables de la pipeline
 models/*

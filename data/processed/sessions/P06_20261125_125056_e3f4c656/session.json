@@ -1,0 +1,212 @@
+{
+  "schema_version": 3,
+  "mod_version": "1.0.1",
+  "session_id": "P06_20261125_125056_e3f4c656",
+  "launch_id": "6bb1c336-611e-4e0d-ac23-978ede4cbe70",
+  "player_id": "P06",
+  "identity": {
+    "player_id": "P06",
+    "source": "install_id",
+    "steam_name": "P06",
+    "steam_id64": "P06",
+    "steam_account_id": "P06"
+  },
+  "experience": {
+    "achievements_total": 63,
+    "achievements_unlocked": [
+      "PROTECTED",
+      "CHARMED",
+      "ENCHANTED",
+      "SOULFUL",
+      "FK_DEFEAT",
+      "HORNET_1",
+      "HORNET_2",
+      "SOUL_MASTER_DEFEAT",
+      "BROKEN_VESSEL",
+      "DREAM_BROKEN_VESSEL",
+      "DUNG_DEFENDER",
+      "MANTIS_LORDS",
+      "ATTUNEMENT",
+      "GRUBFRIEND",
+      "STAG_STATION_HALF",
+      "TEACHER",
+      "WATCHER",
+      "BEAST",
+      "MAP",
+      "COLOSSEUM_1",
+      "ENDING_A"
+    ],
+    "achievements_source": "platform",
+    "steam_playtime_min": null,
+    "saves": [
+      {
+        "slot": 1,
+        "play_time_s": 88205.0,
+        "completion": 75.0,
+        "unlocked_completion_rate": true,
+        "permadeath_mode": 0,
+        "boss_rush_mode": false,
+        "map_zone": "FINAL_BOSS",
+        "max_health": 7
+      },
+      {
+        "slot": 2,
+        "play_time_s": 16748.3066,
+        "completion": 18.0,
+        "unlocked_completion_rate": false,
+        "permadeath_mode": 0,
+        "boss_rush_mode": false,
+        "map_zone": "CITY",
+        "max_health": 5
+      }
+    ]
+  },
+  "game": {
+    "api_version": "1.5.78.11833-77",
+    "unity_version": "2020.2.2f1",
+    "build_branch": "trunk",
+    "build_revision": "11833",
+    "save_version": "1.5.78.11833",
+    "platform": "WindowsPlayer",
+    "other_mods": []
+  },
+  "save": {
+    "slot": 2,
+    "file_sha256": "6db6b97bc05fc0e78fea7d229a06699a6663061c9703f4a727e48b98836aef87",
+    "start_kind": "load"
+  },
+  "display": {
+    "width": 1280,
+    "height": 720,
+    "fullscreen_mode": "ExclusiveFullScreen",
+    "refresh_rate": 90,
+    "vsync": 0,
+    "target_fps": -1
+  },
+  "settings": {
+    "sample_hz": 60,
+    "auto_upload": true,
+    "hide_hud": false,
+    "debug": false
+  },
+  "start_utc": "2026-11-25T12:50:56.0128337Z",
+  "end": {
+    "utc": "2026-11-25T12:56:23.7352630Z",
+    "reason": "quit_menu",
+    "t_game": 318.7936954158358,
+    "t_real": 327.7177513
+  },
+  "progress_start": {
+    "nailDamage": 9,
+    "nailSmithUpgrades": 1,
+    "maxHealth": 5,
+    "maxHealthBase": 5,
+    "heartPieces": 1,
+    "maxMP": 66,
+    "MPReserveMax": 0,
+    "vesselFragments": 1,
+    "fireballLevel": 1,
+    "quakeLevel": 0,
+    "screamLevel": 0,
+    "hasNailArt": false,
+    "hasCyclone": false,
+    "hasDashSlash": false,
+    "hasUpwardSlash": false,
+    "hasDreamNail": false,
+    "hasDash": true,
+    "hasWalljump": true,
+    "hasSuperDash": false,
+    "hasShadowDash": false,
+    "hasAcidArmour": false,
+    "hasDoubleJump": false,
+    "hasKingsBrand": false,
+    "charmSlots": 5,
+    "charmsOwned": 8,
+    "charms_got": [
+      1,
+      2,
+      6,
+      12,
+      19,
+      20,
+      31,
+      33
+    ],
+    "equippedCharms": [
+      19,
+      33
+    ],
+    "geo": 0,
+    "completionPercentage": 18.0,
+    "playTime": 16748.3066,
+    "permadeathMode": 0,
+    "bossRushMode": false,
+    "mapZone": "CITY",
+    "respawnScene": "Ruins1_31",
+    "version": "1.5.78.11833"
+  },
+  "progress_end": {
+    "nailDamage": 9,
+    "nailSmithUpgrades": 1,
+    "maxHealth": 5,
+    "maxHealthBase": 5,
+    "heartPieces": 1,
+    "maxMP": 66,
+    "MPReserveMax": 0,
+    "vesselFragments": 1,
+    "fireballLevel": 1,
+    "quakeLevel": 0,
+    "screamLevel": 0,
+    "hasNailArt": false,
+    "hasCyclone": false,
+    "hasDashSlash": false,
+    "hasUpwardSlash": false,
+    "hasDreamNail": false,
+    "hasDash": true,
+    "hasWalljump": true,
+    "hasSuperDash": false,
+    "hasShadowDash": false,
+    "hasAcidArmour": false,
+    "hasDoubleJump": false,
+    "hasKingsBrand": false,
+    "charmSlots": 5,
+    "charmsOwned": 8,
+    "charms_got": [
+      1,
+      2,
+      6,
+      12,
+      19,
+      20,
+      31,
+      33
+    ],
+    "equippedCharms": [
+      19,
+      33
+    ],
+    "geo": 0,
+    "completionPercentage": 18.0,
+    "playTime": 17067.1016,
+    "permadeathMode": 0,
+    "bossRushMode": false,
+    "mapZone": "CITY",
+    "respawnScene": "Ruins1_31",
+    "version": "1.5.78.11833"
+  },
+  "counters": {
+    "events": 1303,
+    "hook_errors": 0,
+    "pd_suppressed": {
+      "journalEntriesCompleted": 54,
+      "MPCharge": 3
+    },
+    "pd_unknown_fields": 1,
+    "dropped_events": 0,
+    "dropped_frames": 0,
+    "dropped_inputs": 0,
+    "frames": 19400,
+    "inputs": 3457,
+    "write_errors": 0
+  }
+}

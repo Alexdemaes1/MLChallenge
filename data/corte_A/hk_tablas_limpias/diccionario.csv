@@ -1,0 +1,596 @@
+table,table_desc,column,dtype,pct_null,example,desc
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,visit_id,str,0.0,P02_20261123_195217_2ec53b6f_0000,id de visita: <session>_<nº>
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,player_id,str,0.0,P02,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,jugador,str,0.0,P02,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,session,str,0.0,P02_20261123_195217_2ec53b6f,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,visit_idx,int64,0.0,0,nº de visita dentro de la sesión
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,scene,str,0.0,Opening_Sequence,escena base (Crossroads_01…)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,map_zone,str,0.0,NONE,zona del mapa (CROSSROADS…)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,scene_type,str,0.0,CUTSCENE,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,non_gameplay,bool,0.0,True,"escena sin juego (menú, cinemática, Knight_Pickup…)"
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,entry_gate,str,0.0,,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,load_s,float64,0.0,0.3621,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,start_seq,int64,0.0,10,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,end_seq,int64,0.0,39,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,t_game_enter,float64,0.0,0.091,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,t_game_exit,float64,0.0,1.9853,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,t_real_enter,float64,0.0,2.9591,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,t_real_exit,float64,0.0,27.9744,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,play_time_enter,float64,0.0,0.091,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,exit_reason,str,0.0,new_game,"motivo de salida: gate, door, death, stag, dream, quit_menu… (sin_salida/fin_sesion = no registrada)"
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,exit_to,str,0.0,Tutorial_01,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,exit_gate,object,8.8,right1,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_nailDamage,int64,0.0,5,progreso del jugador al entrar en la sala: nailDamage
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_nailSmithUpgrades,int64,0.0,0,progreso del jugador al entrar en la sala: nailSmithUpgrades
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_maxHealth,int64,0.0,5,progreso del jugador al entrar en la sala: maxHealth
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_maxHealthBase,int64,0.0,5,progreso del jugador al entrar en la sala: maxHealthBase
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_heartPieces,int64,0.0,0,progreso del jugador al entrar en la sala: heartPieces
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_maxMP,int64,0.0,99,progreso del jugador al entrar en la sala: maxMP
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_MPReserveMax,int64,0.0,0,progreso del jugador al entrar en la sala: MPReserveMax
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_vesselFragments,int64,0.0,0,progreso del jugador al entrar en la sala: vesselFragments
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_fireballLevel,int64,0.0,0,progreso del jugador al entrar en la sala: fireballLevel
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_quakeLevel,int64,0.0,0,progreso del jugador al entrar en la sala: quakeLevel
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_screamLevel,int64,0.0,0,progreso del jugador al entrar en la sala: screamLevel
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_charmSlots,int64,0.0,3,progreso del jugador al entrar en la sala: charmSlots
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_charmsOwned,int64,0.0,0,progreso del jugador al entrar en la sala: charmsOwned
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_geo,int64,0.0,0,progreso del jugador al entrar en la sala: geo
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_completionPercentage,float64,0.0,0.0,progreso del jugador al entrar en la sala: completionPercentage
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasDash,bool,0.0,False,progreso del jugador al entrar en la sala: hasDash
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasWalljump,bool,0.0,False,progreso del jugador al entrar en la sala: hasWalljump
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasSuperDash,bool,0.0,False,progreso del jugador al entrar en la sala: hasSuperDash
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasShadowDash,bool,0.0,False,progreso del jugador al entrar en la sala: hasShadowDash
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasAcidArmour,bool,0.0,False,progreso del jugador al entrar en la sala: hasAcidArmour
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasDoubleJump,bool,0.0,False,progreso del jugador al entrar en la sala: hasDoubleJump
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasDreamNail,bool,0.0,False,progreso del jugador al entrar en la sala: hasDreamNail
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasNailArt,bool,0.0,False,progreso del jugador al entrar en la sala: hasNailArt
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasCyclone,bool,0.0,False,progreso del jugador al entrar en la sala: hasCyclone
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasDashSlash,bool,0.0,False,progreso del jugador al entrar en la sala: hasDashSlash
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasUpwardSlash,bool,0.0,False,progreso del jugador al entrar en la sala: hasUpwardSlash
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasKingsBrand,bool,0.0,False,progreso del jugador al entrar en la sala: hasKingsBrand
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_hasLantern,bool,0.0,False,progreso del jugador al entrar en la sala: hasLantern
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_permadeathMode,int64,0.0,0,progreso del jugador al entrar en la sala: permadeathMode
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_equipped_charms,str,0.0,,progreso del jugador al entrar en la sala: equipped_charms
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,prog_n_equipped_charms,int64,0.0,0,progreso del jugador al entrar en la sala: n_equipped_charms
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,enemies_spawned,float64,0.0,0.0,enemigos vivos que aparecen
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,enemy_hp_spawned,float64,0.0,0.0,vida total de esos enemigos
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,t_control_ready,float64,2.4,4.7891,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,env_breaks,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,geo_gained,float64,0.0,0.0,geo ganado (suma de subidas de geo)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,geo_lost_or_spent,float64,0.0,0.0,geo perdido o gastado
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,hits_dealt,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,hits_blocked,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,damage_dealt,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,spell_hits,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,enemies_killed,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,geo_from_kills,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,enemy_hp_killed,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,hits_taken,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,damage_taken,float64,0.0,0.0,máscaras perdidas (vida + azul) · OBJETIVO regresión
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,hits_taken_enemy,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,hits_taken_hazard,float64,0.0,0.0,golpes de pinchos/ácido/lava/foso
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,hazard_respawns,float64,0.0,0.0,veces que reaparece tras un peligro
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,items_got,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,focus_starts,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,hp_recovered,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,new_scene_in_save,float64,0.0,0.0,1 si es la primera vez que esa partida entra en la sala (scenesVisited)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,bench_rests,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,deaths,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,bosses_defeated,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,abilities_gained,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,pauses,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,map_opens,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,map_time_s,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_frames,float64,2.2,109.0,movimiento (frames jugables): frames
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_airborne_pct,float64,2.2,0.0,fracción de frames en el aire (hero_state=3)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_speed_mean,float64,2.2,0.0,velocidad media (|v|)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_speed_max,float64,2.2,0.0,movimiento (frames jugables): speed_max
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_vx_abs_mean,float64,2.2,0.0,movimiento (frames jugables): vx_abs_mean
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_distance,float64,2.2,0.0025999999993473466,distancia recorrida (unidades)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_turns,float64,2.2,0.0,cambios de orientación
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_x_min,float64,2.2,-32.9716,movimiento (frames jugables): x_min
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_x_max,float64,2.2,-32.9716,movimiento (frames jugables): x_max
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_y_min,float64,2.2,-2000.0001,movimiento (frames jugables): y_min
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_y_max,float64,2.2,-1999.9999,movimiento (frames jugables): y_max
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_hp_min,float64,2.2,5.0,movimiento (frames jugables): hp_min
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_hp_mean,float64,2.2,5.0,movimiento (frames jugables): hp_mean
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_soul_mean,float64,2.2,0.0,movimiento (frames jugables): soul_mean
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_accepting_pct,float64,2.2,1.0,movimiento (frames jugables): accepting_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_onGround_pct,float64,2.2,0.0,movimiento (frames jugables): onGround_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_jumping_pct,float64,2.2,0.0,movimiento (frames jugables): jumping_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_wallJumping_pct,float64,2.2,0.0,movimiento (frames jugables): wallJumping_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_doubleJumping_pct,float64,2.2,0.0,movimiento (frames jugables): doubleJumping_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_nailCharging_pct,float64,2.2,0.0,movimiento (frames jugables): nailCharging_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_shadowDashing_pct,float64,2.2,0.0,movimiento (frames jugables): shadowDashing_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_swimming_pct,float64,2.2,0.0,movimiento (frames jugables): swimming_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_falling_pct,float64,2.2,0.0,movimiento (frames jugables): falling_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_dashing_pct,float64,2.2,0.0,movimiento (frames jugables): dashing_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_superDashing_pct,float64,2.2,0.0,movimiento (frames jugables): superDashing_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_wallSliding_pct,float64,2.2,0.0,movimiento (frames jugables): wallSliding_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_attacking_pct,float64,2.2,0.0,movimiento (frames jugables): attacking_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_recoiling_pct,float64,2.2,0.0,movimiento (frames jugables): recoiling_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_invulnerable_pct,float64,2.2,0.0,movimiento (frames jugables): invulnerable_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_casting_pct,float64,2.2,0.0,movimiento (frames jugables): casting_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_focusing_pct,float64,2.2,0.0,movimiento (frames jugables): focusing_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_inAcid_pct,float64,2.2,0.0,movimiento (frames jugables): inAcid_pct
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_left,float64,0.0,0.0,pulsaciones con accepting=1 de left
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_right,float64,0.0,1.0,pulsaciones con accepting=1 de right
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_up,float64,0.0,0.0,pulsaciones con accepting=1 de up
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_down,float64,0.0,0.0,pulsaciones con accepting=1 de down
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_jump,float64,0.0,0.0,pulsaciones con accepting=1 de jump
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_attack,float64,0.0,0.0,pulsaciones con accepting=1 de attack
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_dash,float64,0.0,0.0,pulsaciones con accepting=1 de dash
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_superDash,float64,0.0,0.0,pulsaciones con accepting=1 de superDash
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_cast,float64,0.0,0.0,pulsaciones con accepting=1 de cast
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_quickCast,float64,0.0,0.0,pulsaciones con accepting=1 de quickCast
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_focus,float64,0.0,0.0,pulsaciones con accepting=1 de focus
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_dreamNail,float64,0.0,0.0,pulsaciones con accepting=1 de dreamNail
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_quickMap,float64,0.0,0.0,pulsaciones con accepting=1 de quickMap
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_openInventory,float64,0.0,0.0,pulsaciones con accepting=1 de openInventory
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_pause,float64,0.0,0.0,pulsaciones con accepting=1 de pause
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_evade,float64,0.0,0.0,pulsaciones con accepting=1 de evade
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_presses_total,float64,0.0,1.0,pulsaciones con accepting=1 de presses_total
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_game_presses,float64,0.0,0.0,pulsaciones con accepting=1 de game_presses
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_axis_changes,float64,0.0,2.0,pulsaciones con accepting=1 de axis_changes
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,in_device,str,0.0,pad,pulsaciones con accepting=1 de device
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,has_frames,bool,0.0,True,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,has_inputs,bool,0.0,True,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,gg_bosses_dead,float64,0.0,0.0,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,dur_game_s,float64,0.0,1.8943,segundos de juego en la sala (sin pausa ni carga) · OBJETIVO regresión
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,dur_real_s,float64,0.0,25.0153,segundos reales (incluye pausa)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,dur_active_s,float64,0.0,1.8943,desde control_ready hasta la salida
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,t_session_min,float64,0.0,0.0015166666666666666,minutos de juego de la sesión al entrar
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,died,bool,0.0,False,murió dentro de la visita
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,complete,bool,0.0,False,la salida no es fin de sesión/menú/carga
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,valid,bool,0.0,False,visita útil para modelar TRAS LA LIMPIEZA (ver motivo_exclusion)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,rate_apm,float64,2.2,31.673969276249796,pulsaciones por minuto de juego (accepting=1)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,rate_game_apm,float64,2.2,0.0,APM solo de acciones de juego
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,rate_jump_per_s,float64,2.2,0.0,tasa: jump_per_s
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,rate_attack_per_s,float64,2.2,0.0,tasa: attack_per_s
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,rate_dash_per_s,float64,2.2,0.0,tasa: dash_per_s
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,rate_cast_per_s,float64,2.2,0.0,tasa: cast_per_s
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,rate_focus_per_s,float64,2.2,0.0,tasa: focus_per_s
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,rate_damage_taken_per_min,float64,2.2,0.0,tasa: damage_taken_per_min
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,rate_kills_per_min,float64,2.2,0.0,tasa: kills_per_min
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,rate_damage_dealt_per_s,float64,2.2,0.0,tasa: damage_dealt_per_s
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_x_range,float64,2.2,0.0,movimiento (frames jugables): x_range
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,mv_y_range,float64,2.2,0.0001999999999497959,movimiento (frames jugables): y_range
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,player_scene_visit_n,int64,0.0,1,nº de veces que este jugador ha entrado en la sala (orden cronológico)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,first_visit_player,bool,0.0,True,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,player_session_n,int64,0.0,1,nº de sesión del jugador
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,qol_tracker,object,83.6,True,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,valid_colab,bool,0.0,False,"criterio original de colab_tablas, antes de la limpieza"
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,n_enem_entrada,float64,0.0,0.0,enemigos vivos presentes al entrar (enemy_spawn reasignados)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,hp_enem_entrada,float64,0.0,0.0,vida total de los enemigos presentes al entrar
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,tipos_enem_entrada,float64,0.0,0.0,tipos distintos de enemigos presentes al entrar
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,afk_s,float64,0.0,0.0,segundos jugando sin ningún input durante más de 20 s seguidos
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,dur_activa_s,float64,0.0,1.8943,dur_game_s menos el tiempo AFK
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,motivo_exclusion,object,0.0,"visita incompleta (menú, fin de sesión, carga)",por qué la visita no es válida (vacío = válida)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,es_godhome,bool,0.0,False,sala de Godhome (GG_*)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,es_sueno,bool,0.0,False,sala de sueño (Dream_*)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,player_experience_h,float64,0.8,71.3242401861111,horas en Steam (o suma de partidas si no hay Steam)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,player_achievements,int64,0.0,3,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,player_beat_game,bool,0.0,True,
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,player_group,str,0.0,experto,"experto si se ha pasado el juego o ≥ 100 h; si no, novato (heurística)"
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,sala_pinchos_otros,float64,15.1,1.0,1 si OTROS jugadores recibieron daño de pinchos en esta sala (vacío si nadie más la visitó)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,sala_acido_otros,float64,15.1,0.0,1 si OTROS jugadores recibieron daño de ácido en esta sala
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,sala_ancho_otros,float64,15.1,195.45999999999998,ancho recorrido por OTROS jugadores en la sala (proxy del tamaño)
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,sala_alto_otros,float64,15.1,85.38000000000001,alto recorrido por OTROS jugadores en la sala
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,sala_rompibles_otros,float64,15.1,54.0,máximo de objetos rompibles distintos que rompió otro jugador en la sala
+visits,Una visita a una sala: de scene_enter al siguiente scene_exit. Unidad de la regresión.,sala_jugadores_otros,int64,0.0,0,nº de OTROS jugadores con observaciones de la sala
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,scene,str,0.0,Town,escena base (Crossroads_01…)
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,map_zone,str,0.0,TOWN,zona del mapa (CROSSROADS…)
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,n_visits,int64,0.0,78,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,n_players,int64,0.0,5,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,n_sessions,int64,0.0,21,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,death_rate,float64,0.0,0.0,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,hazard_respawn_rate,float64,0.0,0.0,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,bench_rest_rate,float64,0.0,0.3333333333333333,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,map_open_rate,float64,0.0,0.11538461538461539,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,x_extent,float64,0.0,258.3406,ancho recorrido por los jugadores (proxy del tamaño)
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,y_extent,float64,0.0,68.543,alto recorrido
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_dur_game_s,float64,0.0,8.266250000000046,mediana entre visitas válidas de dur_game_s
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_dur_active_s,float64,0.0,7.894049999999993,mediana entre visitas válidas de dur_active_s
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_damage_taken,float64,0.0,0.0,mediana entre visitas válidas de damage_taken
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_hits_taken,float64,0.0,0.0,mediana entre visitas válidas de hits_taken
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_hits_taken_hazard,float64,0.0,0.0,mediana entre visitas válidas de hits_taken_hazard
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_enemies_killed,float64,0.0,0.0,mediana entre visitas válidas de enemies_killed
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_damage_dealt,float64,0.0,0.0,mediana entre visitas válidas de damage_dealt
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_geo_gained,float64,0.0,0.0,mediana entre visitas válidas de geo_gained
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_rate_apm,float64,0.0,57.235364808070386,mediana entre visitas válidas de rate_apm
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_rate_game_apm,float64,0.0,36.069987417749935,mediana entre visitas válidas de rate_game_apm
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_rate_jump_per_s,float64,0.0,0.0,mediana entre visitas válidas de rate_jump_per_s
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_rate_attack_per_s,float64,0.0,0.0,mediana entre visitas válidas de rate_attack_per_s
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_rate_dash_per_s,float64,0.0,0.38955671041275547,mediana entre visitas válidas de rate_dash_per_s
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_rate_cast_per_s,float64,0.0,0.0,mediana entre visitas válidas de rate_cast_per_s
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_rate_damage_taken_per_min,float64,0.0,0.0,mediana entre visitas válidas de rate_damage_taken_per_min
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_rate_kills_per_min,float64,0.0,0.0,mediana entre visitas válidas de rate_kills_per_min
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_mv_airborne_pct,float64,0.0,0.18279820795221208,mediana entre visitas válidas de mv_airborne_pct
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_mv_wallSliding_pct,float64,0.0,0.0,mediana entre visitas válidas de mv_wallSliding_pct
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_mv_dashing_pct,float64,0.0,0.125167816412329,mediana entre visitas válidas de mv_dashing_pct
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_mv_attacking_pct,float64,0.0,0.0,mediana entre visitas válidas de mv_attacking_pct
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_mv_swimming_pct,float64,0.0,0.0,mediana entre visitas válidas de mv_swimming_pct
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_mv_speed_mean,float64,0.0,7.481956207728175,mediana entre visitas válidas de mv_speed_mean
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_mv_speed_max,float64,0.0,20.948,mediana entre visitas válidas de mv_speed_max
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_mv_distance,float64,0.0,48.72624141225508,mediana entre visitas válidas de mv_distance
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_mv_turns,float64,0.0,1.0,mediana entre visitas válidas de mv_turns
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,med_mv_onGround_pct,float64,0.0,0.809854688040595,mediana entre visitas válidas de mv_onGround_pct
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,n_enemies_seen,float64,0.0,0.0,enemigos distintos vistos en la sala (enemy_spawn)
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,n_enemy_types,float64,0.0,0.0,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,enemy_hp_total,float64,0.0,0.0,suma de la vida máxima de esos enemigos
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,enemy_hp_max,float64,0.0,0.0,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,has_boss,bool,0.0,False,se ha visto un jefe en la sala
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,has_bench,bool,0.0,True,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,n_breakables_seen,float64,0.0,2.0,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,hazard_kinds,str,71.9,pinchos,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,n_exit_gates,float64,0.0,10.0,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,n_neighbors_out,float64,0.0,8.0,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,n_entry_gates,float64,0.0,9.0,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,n_neighbors_in,float64,0.0,9.0,
+rooms,Una sala (escena). Medianas de las visitas válidas + lo visto en eventos + grafo. Unidad del clustering.,degree,float64,0.0,9.0,nº de salas vecinas distintas (por puertas) en el grafo observado
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",player_id,str,0.0,P02,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",jugador,str,0.0,P02,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",steam_playtime_h,float64,40.0,1.9666666666666666,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",saves_playtime_h,float64,20.0,71.3242401861111,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",n_saves,int64,0.0,3,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",max_save_completion,float64,20.0,110.0,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",any_save_unlocked_completion,bool,0.0,True,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",n_achievements,int64,0.0,3,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",achievements_total,int64,0.0,63,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",beat_game_achievement,bool,0.0,False,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",steel_soul,bool,0.0,False,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",n_sessions,int64,0.0,4,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",first_session_utc,"datetime64[ns, UTC]",0.0,2026-11-23 19:52:17.776480500+00:00,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",last_session_utc,"datetime64[ns, UTC]",0.0,2026-11-25 17:08:35.712192400+00:00,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",recorded_game_h,float64,0.0,2.107511961225989,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",recorded_real_h,float64,0.0,3.1403211750555555,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",n_visits_valid,int64,0.0,226,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",n_scenes_distinct,int64,0.0,87,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",n_zones_distinct,int64,0.0,10,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",deaths_per_h,float64,0.0,1.5589010630882496,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",damage_taken_per_h,float64,0.0,64.95421096201041,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",kills_per_h,float64,0.0,178.23435487975655,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",hazard_respawns_per_h,float64,0.0,11.951574817009915,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",median_room_time_s,float64,0.0,18.822150000000022,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",apm_median,float64,0.0,111.89367887346327,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",airborne_pct_median,float64,0.0,0.33434566949895994,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",speed_mean_median,float64,0.0,8.575399779067677,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",main_device,str,0.0,pad,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",progress_completion_max,float64,0.0,13.0,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",progress_nail_max,float64,0.0,5.0,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",progress_maxhealth_max,float64,0.0,5.0,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",used_qol_tracker,bool,0.0,False,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",experience_h,float64,20.0,71.3242401861111,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",beat_game,bool,0.0,True,
+players,"Un jugador: experiencia (Steam, logros, partidas), volumen grabado y estilo agregado.",group,str,0.0,experto,
+transitions,"Paso observado de una sala a otra (con motivo y gates), contado.",from_scene,str,0.0,Town,
+transitions,"Paso observado de una sala a otra (con motivo y gates), contado.",to_scene,str,0.0,Crossroads_01,
+transitions,"Paso observado de una sala a otra (con motivo y gates), contado.",reason,str,0.0,gate,
+transitions,"Paso observado de una sala a otra (con motivo y gates), contado.",exit_gate,str,15.6,bot1,
+transitions,"Paso observado de una sala a otra (con motivo y gates), contado.",entry_gate,str,4.4,top1,
+transitions,"Paso observado de una sala a otra (con motivo y gates), contado.",n,int64,0.0,28,
+transitions,"Paso observado de una sala a otra (con motivo y gates), contado.",n_players,int64,0.0,5,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",player_id,str,0.0,P06,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",jugador,str,0.0,P06,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",session,str,0.0,P06_20261128_092854_9db1389a,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",visit_id,str,0.0,P06_20261128_092854_9db1389a_0008,id de visita: <session>_<nº>
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",seq,int64,0.0,945,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",t_game,float64,0.0,217.4846,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",scene,str,0.0,Mines_35,escena base (Crossroads_01…)
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",zone_kind,str,0.0,death,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",src,str,0.0,Spike Collider (3),
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",src_norm,str,0.0,Spike Collider,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",geo_before,int64,0.0,1290,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",boss_level,int64,0.0,-1,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",x,float64,0.0,86.2675,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",y,float64,0.0,18.7466,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",last_hit_hazard,str,0.0,pinchos,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",map_zone,str,0.0,MINES,zona del mapa (CROSSROADS…)
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",t_game_enter,float64,0.0,148.6337,
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",player_experience_h,float64,1.2,31.532830944444445,horas en Steam (o suma de partidas si no hay Steam)
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",player_group,str,0.0,experto,"experto si se ha pasado el juego o ≥ 100 h; si no, novato (heurística)"
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_nailDamage,int64,0.0,9,progreso del jugador al entrar en la sala: nailDamage
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_nailSmithUpgrades,int64,0.0,1,progreso del jugador al entrar en la sala: nailSmithUpgrades
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_maxHealth,int64,0.0,6,progreso del jugador al entrar en la sala: maxHealth
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_maxHealthBase,int64,0.0,6,progreso del jugador al entrar en la sala: maxHealthBase
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_heartPieces,int64,0.0,0,progreso del jugador al entrar en la sala: heartPieces
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_maxMP,int64,0.0,66,progreso del jugador al entrar en la sala: maxMP
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_MPReserveMax,int64,0.0,33,progreso del jugador al entrar en la sala: MPReserveMax
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_vesselFragments,int64,0.0,0,progreso del jugador al entrar en la sala: vesselFragments
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_fireballLevel,int64,0.0,1,progreso del jugador al entrar en la sala: fireballLevel
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_quakeLevel,int64,0.0,1,progreso del jugador al entrar en la sala: quakeLevel
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_screamLevel,int64,0.0,0,progreso del jugador al entrar en la sala: screamLevel
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_charmSlots,int64,0.0,6,progreso del jugador al entrar en la sala: charmSlots
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_charmsOwned,int64,0.0,12,progreso del jugador al entrar en la sala: charmsOwned
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_geo,int64,0.0,28,progreso del jugador al entrar en la sala: geo
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_completionPercentage,float64,0.0,30.0,progreso del jugador al entrar en la sala: completionPercentage
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasDash,bool,0.0,True,progreso del jugador al entrar en la sala: hasDash
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasWalljump,bool,0.0,True,progreso del jugador al entrar en la sala: hasWalljump
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasSuperDash,bool,0.0,True,progreso del jugador al entrar en la sala: hasSuperDash
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasShadowDash,bool,0.0,False,progreso del jugador al entrar en la sala: hasShadowDash
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasAcidArmour,bool,0.0,False,progreso del jugador al entrar en la sala: hasAcidArmour
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasDoubleJump,bool,0.0,False,progreso del jugador al entrar en la sala: hasDoubleJump
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasDreamNail,bool,0.0,True,progreso del jugador al entrar en la sala: hasDreamNail
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasNailArt,bool,0.0,False,progreso del jugador al entrar en la sala: hasNailArt
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasCyclone,bool,0.0,False,progreso del jugador al entrar en la sala: hasCyclone
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasDashSlash,bool,0.0,False,progreso del jugador al entrar en la sala: hasDashSlash
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasUpwardSlash,bool,0.0,False,progreso del jugador al entrar en la sala: hasUpwardSlash
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasKingsBrand,bool,0.0,False,progreso del jugador al entrar en la sala: hasKingsBrand
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_hasLantern,bool,0.0,True,progreso del jugador al entrar en la sala: hasLantern
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_permadeathMode,int64,0.0,0,progreso del jugador al entrar en la sala: permadeathMode
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_equipped_charms,str,0.0,1;6;19,progreso del jugador al entrar en la sala: equipped_charms
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",prog_n_equipped_charms,int64,0.0,3,progreso del jugador al entrar en la sala: n_equipped_charms
+deaths,"Una muerte del jugador, con causa, sala, golpe previo y progreso en ese momento.",t_in_room_s,float64,0.0,68.8509,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",enemy_type,str,0.0,LaserBug,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",n_spawned,float64,0.0,665.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",n_killed,float64,0.0,20.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",hits_received,float64,0.0,20.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",damage_received,float64,0.0,300.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",hp_max,float64,44.5,15.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",hp_median,float64,44.5,15.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",geo_value_median,float64,49.2,8.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",hits_to_player,float64,0.0,6.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",damage_to_player,float64,0.0,6.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",kills_player,float64,0.0,0.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",n_scenes,int64,0.0,4,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",n_players,int64,0.0,3,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",hits_per_kill,float64,49.2,1.0,
+enemies,"Un tipo de enemigo: apariciones, muertes, golpes recibidos/dados y geo.",damage_to_player_per_spawn,float64,44.5,0.009022556390977444,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",visit_id,str,0.0,P02_20261123_200231_2e45b4eb_0008,id de visita: <session>_<nº>
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",player_id,str,0.0,P02,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",jugador,str,0.0,P02,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",session,str,0.0,P02_20261123_200231_2e45b4eb,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",kind,str,0.0,overworld,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",scene,str,0.0,Crossroads_10,escena base (Crossroads_01…)
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",boss,str,0.0,FalseKnight,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",map_zone,str,0.0,CROSSROADS,zona del mapa (CROSSROADS…)
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",attempt_n,int64,0.0,1,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",won,bool,0.0,True,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",died,bool,0.0,False,murió dentro de la visita
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",exit_reason,str,0.0,gate,"motivo de salida: gate, door, death, stag, dream, quit_menu… (sin_salida/fin_sesion = no registrada)"
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",dur_game_s,float64,0.0,175.68250000000003,segundos de juego en la sala (sin pausa ni carga) · OBJETIVO regresión
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",damage_taken,float64,0.0,1.0,máscaras perdidas (vida + azul) · OBJETIVO regresión
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",hits_taken,float64,0.0,1.0,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",damage_dealt,float64,0.0,390.0,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",hits_dealt,float64,0.0,82.0,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",hp_recovered,float64,0.0,1.0,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",focus_starts,float64,0.0,1.0,
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",player_experience_h,float64,0.0,71.3242401861111,horas en Steam (o suma de partidas si no hay Steam)
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",player_group,str,0.0,experto,"experto si se ha pasado el juego o ≥ 100 h; si no, novato (heurística)"
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_nailDamage,int64,0.0,5,progreso del jugador al entrar en la sala: nailDamage
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_nailSmithUpgrades,int64,0.0,0,progreso del jugador al entrar en la sala: nailSmithUpgrades
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_maxHealth,int64,0.0,5,progreso del jugador al entrar en la sala: maxHealth
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_maxHealthBase,int64,0.0,5,progreso del jugador al entrar en la sala: maxHealthBase
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_heartPieces,int64,0.0,0,progreso del jugador al entrar en la sala: heartPieces
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_maxMP,int64,0.0,99,progreso del jugador al entrar en la sala: maxMP
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_MPReserveMax,int64,0.0,0,progreso del jugador al entrar en la sala: MPReserveMax
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_vesselFragments,int64,0.0,0,progreso del jugador al entrar en la sala: vesselFragments
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_fireballLevel,int64,0.0,0,progreso del jugador al entrar en la sala: fireballLevel
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_quakeLevel,int64,0.0,0,progreso del jugador al entrar en la sala: quakeLevel
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_screamLevel,int64,0.0,0,progreso del jugador al entrar en la sala: screamLevel
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_charmSlots,int64,0.0,3,progreso del jugador al entrar en la sala: charmSlots
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_charmsOwned,int64,0.0,1,progreso del jugador al entrar en la sala: charmsOwned
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_geo,int64,0.0,155,progreso del jugador al entrar en la sala: geo
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_completionPercentage,float64,0.0,1.0,progreso del jugador al entrar en la sala: completionPercentage
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasDash,bool,0.0,False,progreso del jugador al entrar en la sala: hasDash
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasWalljump,bool,0.0,False,progreso del jugador al entrar en la sala: hasWalljump
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasSuperDash,bool,0.0,False,progreso del jugador al entrar en la sala: hasSuperDash
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasShadowDash,bool,0.0,False,progreso del jugador al entrar en la sala: hasShadowDash
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasAcidArmour,bool,0.0,False,progreso del jugador al entrar en la sala: hasAcidArmour
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasDoubleJump,bool,0.0,False,progreso del jugador al entrar en la sala: hasDoubleJump
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasDreamNail,bool,0.0,False,progreso del jugador al entrar en la sala: hasDreamNail
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasNailArt,bool,0.0,False,progreso del jugador al entrar en la sala: hasNailArt
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasCyclone,bool,0.0,False,progreso del jugador al entrar en la sala: hasCyclone
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasDashSlash,bool,0.0,False,progreso del jugador al entrar en la sala: hasDashSlash
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasUpwardSlash,bool,0.0,False,progreso del jugador al entrar en la sala: hasUpwardSlash
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasKingsBrand,bool,0.0,False,progreso del jugador al entrar en la sala: hasKingsBrand
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_hasLantern,bool,0.0,False,progreso del jugador al entrar en la sala: hasLantern
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_permadeathMode,int64,0.0,0,progreso del jugador al entrar en la sala: permadeathMode
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_equipped_charms,str,0.0,6,progreso del jugador al entrar en la sala: equipped_charms
+boss_fights,"Una visita a una sala donde se ha visto un jefe (intento): resultado, daño y duración.",prog_n_equipped_charms,int64,0.0,1,progreso del jugador al entrar en la sala: n_equipped_charms
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,player_id,str,0.0,P05,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,jugador,str,0.0,P05,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,session,str,0.0,P05_20261122_184834_aaf58726,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,schema_version,int64,0.0,3,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,mod_version,str,0.0,1.0.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,session_id,str,0.0,aaf58726-ceb9-477c-8725-45f7284d8617,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,launch_id,str,0.0,c34adf8b-ed09-421d-8db7-fdc5c801fb46,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,start_utc,"datetime64[ns, UTC]",0.0,2026-11-22 18:48:34.095445900+00:00,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,identity.source,str,0.0,steam_active_user,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,experience.achievements_total,int64,0.0,63,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,experience.achievements_source,str,0.0,platform,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,experience.steam_playtime_min,float64,36.1,12302.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,experience.steam_playtime_source,str,36.1,active_user,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,experience.steam_accounts,float64,27.8,1.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,game.api_version,str,0.0,1.5.78.11833-77,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,game.unity_version,str,0.0,2020.2.2f1,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,game.build_branch,str,0.0,trunk,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,game.build_revision,str,0.0,11833,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,game.save_version,str,0.0,1.5.78.11833,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,game.platform,str,0.0,WindowsPlayer,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,game.other_mods,str,0.0,[],
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,save.slot,int64,0.0,2,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,save.file_sha256,str,16.7,170d3e98dc8bbec8c12f39feaf2654c94a3c99857cfdcc4c2878c87a4ad68a9c,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,save.start_kind,str,0.0,new_game,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,display.width,int64,0.0,2560,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,display.height,int64,0.0,1440,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,display.fullscreen_mode,str,0.0,FullScreenWindow,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,display.refresh_rate,int64,0.0,180,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,display.vsync,int64,0.0,1,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,display.target_fps,int64,0.0,-1,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,settings.sample_hz,int64,0.0,60,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,settings.auto_upload,bool,0.0,True,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,settings.hide_hud,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,settings.debug,bool,0.0,True,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,end.utc,"datetime64[ns, UTC]",0.0,2026-11-22 20:11:32.443171200+00:00,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,end.reason,str,0.0,quit_menu,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,end.t_game,float64,2.8,4796.03759712528,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,end.t_real,float64,2.8,4971.9026886,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.nailDamage,int64,0.0,5,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.nailSmithUpgrades,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.maxHealth,int64,0.0,5,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.maxHealthBase,int64,0.0,5,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.heartPieces,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.maxMP,int64,0.0,99,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.MPReserveMax,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.vesselFragments,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.fireballLevel,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.quakeLevel,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.screamLevel,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasNailArt,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasCyclone,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasDashSlash,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasUpwardSlash,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasDreamNail,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasDash,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasWalljump,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasSuperDash,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasShadowDash,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasAcidArmour,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasDoubleJump,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.hasKingsBrand,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.charmSlots,int64,0.0,3,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.charmsOwned,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.charms_got,str,0.0,[],
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.equippedCharms,str,0.0,[],
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.geo,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.completionPercentage,float64,0.0,0.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.playTime,float64,0.0,0.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.permadeathMode,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.bossRushMode,bool,0.0,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.mapZone,str,0.0,KINGS_PASS,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.respawnScene,str,0.0,Tutorial_01,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_start.version,str,0.0,1.5.78.11833,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.nailDamage,float64,2.8,9.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.nailSmithUpgrades,float64,2.8,1.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.maxHealth,float64,2.8,5.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.maxHealthBase,float64,2.8,5.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.heartPieces,float64,2.8,1.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.maxMP,float64,2.8,99.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.MPReserveMax,float64,2.8,0.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.vesselFragments,float64,2.8,0.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.fireballLevel,float64,2.8,1.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.quakeLevel,float64,2.8,1.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.screamLevel,float64,2.8,0.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasNailArt,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasCyclone,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasDashSlash,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasUpwardSlash,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasDreamNail,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasDash,object,2.8,True,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasWalljump,object,2.8,True,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasSuperDash,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasShadowDash,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasAcidArmour,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasDoubleJump,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.hasKingsBrand,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.charmSlots,float64,2.8,4.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.charmsOwned,float64,2.8,7.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.charms_got,str,2.8,"[2, 6, 13, 19, 20, 31, 33]",
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.equippedCharms,str,2.8,[19],
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.geo,float64,2.8,1502.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.completionPercentage,float64,2.8,19.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.playTime,float64,2.8,4795.988,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.permadeathMode,float64,2.8,0.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.bossRushMode,object,2.8,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.mapZone,str,2.8,TOWN,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.respawnScene,str,2.8,Town,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end.version,str,2.8,1.5.78.11833,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.events,int64,0.0,17974,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.hook_errors,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.pd_suppressed.MPCharge,float64,11.1,52.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.pd_suppressed.journalEntriesCompleted,float64,13.9,133.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.pd_suppressed.geo,float64,55.6,36.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.pd_unknown_fields,int64,0.0,2,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.dropped_events,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.dropped_frames,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.dropped_inputs,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.frames,int64,0.0,297487,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.inputs,int64,0.0,40968,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.write_errors,int64,0.0,0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,n_achievements,float64,2.8,51.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.pd_suppressed.charmsOwned,float64,69.4,132.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.pd_suppressed.journalNotesCompleted,float64,66.7,222.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,counters.pd_suppressed.MPReserve,float64,69.4,661.0,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,progress_end,float64,100.0,,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,settings.qol_tracker,object,72.2,True,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,settings.qol_show_all_pins,object,86.1,False,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,dur_game_min,float64,2.8,79.93395995208799,
+sessions,Una sesión del mod: session.json aplanado (sin nombre ni id64 de Steam).,dur_real_min,float64,2.8,82.86504481,
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,player_id,str,0.0,P05,
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,jugador,str,0.0,P05,
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,session,str,0.0,P05_20261122_184834_aaf58726,
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,slot,int64,0.0,1,
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,play_time_s,float64,0.0,250855.266,
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,completion,float64,0.0,110.0,
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,unlocked_completion_rate,bool,0.0,True,
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,permadeath_mode,int64,0.0,0,
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,boss_rush_mode,bool,0.0,False,
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,map_zone,str,0.0,GODS_GLORY,zona del mapa (CROSSROADS…)
+saves,Partidas guardadas del jugador al empezar cada sesión (experience.saves).,max_health,int64,0.0,9,
+achievements,Logros desbloqueados por jugador y sesión.,player_id,str,0.0,P05,
+achievements,Logros desbloqueados por jugador y sesión.,jugador,str,0.0,P05,
+achievements,Logros desbloqueados por jugador y sesión.,session,str,0.0,P05_20261122_184834_aaf58726,
+achievements,Logros desbloqueados por jugador y sesión.,achievement,str,0.0,PROTECTED,
+playerdata,Volcado completo de PlayerData al inicio (pd_start) y al final (pd_end) en formato largo.,player_id,str,0.0,P05,
+playerdata,Volcado completo de PlayerData al inicio (pd_start) y al final (pd_end) en formato largo.,jugador,str,0.0,P05,
+playerdata,Volcado completo de PlayerData al inicio (pd_start) y al final (pd_end) en formato largo.,session,str,0.0,P05_20261122_184834_aaf58726,
+playerdata,Volcado completo de PlayerData al inicio (pd_start) y al final (pd_end) en formato largo.,moment,str,0.0,start,
+playerdata,Volcado completo de PlayerData al inicio (pd_start) y al final (pd_end) en formato largo.,t_game,float64,0.0,3.027404001681134,
+playerdata,Volcado completo de PlayerData al inicio (pd_start) y al final (pd_end) en formato largo.,field,str,0.0,awardAllAchievements,
+playerdata,Volcado completo de PlayerData al inicio (pd_start) y al final (pd_end) en formato largo.,value,object,0.1,False,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",scene,str,0.0,Abyss_01,escena base (Crossroads_01…)
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",map_zone,str,0.0,WATERWAYS,zona del mapa (CROSSROADS…)
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",scene_type,str,0.0,GAMEPLAY,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",visits_observed,int64,0.0,12,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",sessions_observed,int64,0.0,6,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",enemy_types,str,33.6,FlyingSentrySword,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",n_gates_observed,int64,0.0,5,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",gates,str,0.0,left1;left2;left3;right1;right2,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",neighbors,str,6.5,Abyss_02;Ruins2_04;Waterways_05;Waterways_07,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",n_breakables_observed,int64,0.0,2,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",has_spikes,int64,0.0,1,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",has_acid,int64,0.0,0,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",has_lava,int64,0.0,0,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",has_pit,int64,0.0,0,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",hazards_observed,str,72.9,spikes,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",is_boss_scene,int64,0.0,0,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",hero_x_min,float64,0.6,0.4,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",hero_y_min,float64,0.6,9.41,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",hero_x_max,float64,0.6,29.64,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",hero_y_max,float64,0.6,168.16,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",hero_span_w,float64,0.6,29.24,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",hero_span_h,float64,0.6,158.75,
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",n_enemigos,int64,0.0,2,"enemigos distintos presentes en la sala (clave normalizada, sin centinelas)"
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",n_tipos_enemigo,int64,0.0,1,tipos de enemigo distintos (sin centinelas)
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",hp_enemigos_total,int64,0.0,50,suma de la vida de los enemigos (sin centinelas)
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",hp_enemigo_max,int64,0.0,25,vida del enemigo más resistente (sin centinelas)
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",n_enemigos_centinela,int64,0.0,0,"enemigos con vida ≥ 9999 (invulnerables o maniquíes), fuera de los recuentos"
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",n_vecinos,int64,0.0,4,salas distintas a las que se ha salido desde esta
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",tamano_desconocido,bool,0.0,False,no hay frames de juego en la sala: tamaño vacío
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",valida_catalogo,bool,0.0,True,sala jugable (scene_type = GAMEPLAY)
+salas_catalogo,"Una sala: características de diseño reconstruidas con scene_features.py (enemigos, jefe, puertas, vecinos, peligros observados, caja recorrida por el héroe), limpias.",motivo_exclusion,str,0.0,,por qué la visita no es válida (vacío = válida)
+salas_enemigos,"Un enemigo de una sala (clave <sala>/<enemigo>), con la marca de vida centinela.",scene,str,0.0,Abyss_01,escena base (Crossroads_01…)
+salas_enemigos,"Un enemigo de una sala (clave <sala>/<enemigo>), con la marca de vida centinela.",key,str,0.0,Abyss_01/Ruins Flying Sentry,
+salas_enemigos,"Un enemigo de una sala (clave <sala>/<enemigo>), con la marca de vida centinela.",type,str,0.0,FlyingSentrySword,
+salas_enemigos,"Un enemigo de una sala (clave <sala>/<enemigo>), con la marca de vida centinela.",name,str,0.0,Ruins Flying Sentry,
+salas_enemigos,"Un enemigo de una sala (clave <sala>/<enemigo>), con la marca de vida centinela.",hp,int64,0.0,25,
+salas_enemigos,"Un enemigo de una sala (clave <sala>/<enemigo>), con la marca de vida centinela.",x,float64,0.0,13.7814,
+salas_enemigos,"Un enemigo de una sala (clave <sala>/<enemigo>), con la marca de vida centinela.",y,float64,0.0,138.9924,
+salas_enemigos,"Un enemigo de una sala (clave <sala>/<enemigo>), con la marca de vida centinela.",centinela,bool,0.0,False,vida ≥ 9999: invulnerable o maniquí
+salas_enemigos,"Un enemigo de una sala (clave <sala>/<enemigo>), con la marca de vida centinela.",hp_desconocida,bool,0.0,False,vida 0 o desconocida
+salas_enemigos,"Un enemigo de una sala (clave <sala>/<enemigo>), con la marca de vida centinela.",motivo_exclusion,str,0.0,,por qué la visita no es válida (vacío = válida)
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",player_id,str,0.0,P02,
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",jugador,str,0.0,P02,
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",scene,str,0.0,Crossroads_01,escena base (Crossroads_01…)
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",visits_observed,int64,0.0,3,
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",sessions_observed,int64,0.0,3,
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",has_spikes,int64,0.0,0,
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",has_acid,int64,0.0,0,
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",n_breakables_observed,int64,0.0,17,
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",hero_x_min,float64,0.3,0.3,
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",hero_y_min,float64,0.3,4.41,
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",hero_x_max,float64,0.3,99.42,
+salas_obs_jugador,"Una sala vista por un jugador: lo que observó él (peligros, caja recorrida, rompibles). Base de las columnas sala_*_otros de visits.",hero_y_max,float64,0.3,25.01,
+events,Todos los eventos del mod; p = payload en JSON. Ver events_por_tipo/ para p desplegado.,(ver docs/schema.md),,,,
+frames,"frames.csv del mod (60 Hz, también en pausa: gs=5) + player_id, session, visit_id.",(ver docs/schema.md),,,,
+inputs,"inputs.csv del mod (cada pulsación/suelta y cambios del stick) + player_id, session, visit_id.",(ver docs/schema.md),,,,
