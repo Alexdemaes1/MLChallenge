@@ -1,0 +1,8 @@
+modelo,brier_sin_tipos,mae_pp_sin_tipos,brier_con_tipos,mae_pp_con_tipos,brier_autogluon,mae_pp_autogluon
+XGBoost logístico,0.02833,5.13589,0.02781,4.77332,0.02536,4.83482
+CatBoost Ordered,0.02719,5.34646,0.02457,4.67093,0.02504,4.87448
+LightGBM GBDT,0.02681,5.53906,0.02519,5.3381,0.02657,5.60498
+LightGBM DART,0.02701,5.67213,,,,
+LightGBM GOSS,,,0.027,5.55728,,
+HistGradientBoosting,0.02925,6.43039,0.02711,5.63848,,
+Referencia global,0.02923,6.88439,0.02923,6.88439,,
