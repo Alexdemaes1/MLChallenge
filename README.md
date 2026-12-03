@@ -32,7 +32,7 @@ Las herramientas sirven para **priorizar qué salas revisar**, no para sustituir
 - **Jugar agresivo sale más caro**, también dentro de cada jugador: el estilo agresivo recibe daño en el 41 % de sus ventanas, frente al 24 % del estilo móvil.
 - **Ni los tipos de sala ni los estilos son categorías naturales.** Son zonas de un continuo que K-means divide de forma útil, y dependen de los dos jugadores con más datos.
 
-El detalle de cada experimento, con tablas y figuras, está en [`docs/experimentos.md`](docs/experimentos.md).
+El informe del trabajo está en [`docs/Informe_ML_Challenge_HKTelemetry.pdf`](docs/Informe_ML_Challenge_HKTelemetry.pdf). En él, los experimentos 10, 20, 30 y 40 aparecen numerados del 1 al 4. El detalle de cada experimento, con tablas y figuras, está en [`docs/experimentos.md`](docs/experimentos.md).
 
 ## Datos
 
@@ -69,7 +69,7 @@ Las cifras de experimentos con cortes distintos no se comparan entre sí.
 │   └── experimentos/          comportamiento.py · tipos_sala.py · permanencia.py
 ├── results/                   métricas y figuras de cada experimento
 ├── models/                    modelos que guarda la pipeline (no se versionan)
-└── docs/                      datos.md y experimentos.md
+└── docs/                      informe en PDF, datos.md y experimentos.md
 ```
 
 Todos los notebooks tienen la misma estructura:
