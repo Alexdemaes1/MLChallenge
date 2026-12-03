@@ -31,7 +31,7 @@ data/
 │   └── sessions/<session_id>/        frames.parquet (60 Hz), inputs.parquet, events.parquet,
 │                                     session.json y estado de la partida al empezar y al acabar
 └── corte_A/                          tablas congeladas del corte A
-    ├── hk_tablas_limpias/            visitas, salas, catálogo de salas y enemigos (experimentos 20 y 30)
+    ├── hk_tablas_limpias/            visitas, salas, catálogo de salas y enemigos (experimento 20)
     └── dataset_S8_supervivencia_sala.csv    una fila por visita jugable (experimento 40)
 ```
 

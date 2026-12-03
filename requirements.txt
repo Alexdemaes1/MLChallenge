@@ -1,4 +1,4 @@
-# Entorno de los notebooks y de la pipeline. Probado en Google Colab (Python 3.13).
+# Entorno de los notebooks y de la pipeline. Probado en Google Colab (Python 3.13) y en local (Python 3.12).
 # Las versiones fijadas son las que imprime el notebook 30 en su ejecución: no cambiarlas
 # sin comprobar que las cifras de los notebooks 20, 30 y 40 salen iguales.
 
@@ -15,7 +15,7 @@ threadpoolctl
 xgboost==3.4.1
 lightgbm==4.6.0
 catboost==1.2.10
-scikit-survival          # experimento 40 (Random Survival Forest, Cox)
+scikit-survival==0.26.0  # experimento 40 (Random Survival Forest, Cox); ver la cabecera del notebook 40
 
 # Gráficos
 matplotlib
