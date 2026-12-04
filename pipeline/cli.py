@@ -3,10 +3,10 @@
 Uso: python -m pipeline.cli {build|train|predict} ...
 
   build                               construye las tablas de los experimentos 10 y 20
-  train {10,20,40}                    entrena el modelo del experimento y guarda modelo y métricas
-  predict {10,20,40} [--entrada T]    predice con el modelo guardado sobre una tabla
+  train {10,20,30,40}                 entrena el modelo del experimento y guarda modelo y métricas
+  predict {10,20,30,40} [--entrada T] predice con el modelo guardado sobre una tabla
 
-Los datos vienen con el repositorio (data/). El experimento 30 solo está como notebook.
+Los datos vienen con el repositorio (data/). El experimento 30 se reproduce sin AutoGluon.
 """
 import argparse
 import sys
@@ -17,10 +17,13 @@ import pandas as pd
 from pipeline import config
 
 EXPERIMENTOS = ["10", "20", "30", "40"]
-RESULTADOS = {"10": "10_comportamiento", "20": "20_tipos_de_sala", "40": "40_permanencia_en_sala"}
+RESULTADOS = {"10": "10_comportamiento", "20": "20_tipos_de_sala", "30": "30_riesgo_de_muerte",
+              "40": "40_permanencia_en_sala"}
 TABLA_10 = config.TABLAS / "ventanas_10.parquet"
 TABLA_20 = config.TABLAS / "salas_20.parquet"
 TABLAS_20 = config.CORTE_A / "hk_tablas_limpias"
+CATALOGO_30 = config.CORTE_A / "salas_hktelemetry"
+VISITAS_30 = config.CORTE_A / "hk_tablas_ligeras" / "visits.csv"
 DATASET_40 = config.CORTE_A / "dataset_S8_supervivencia_sala.csv"
 
 
@@ -48,7 +51,7 @@ def build(args):
 
 
 def train(args):
-    exp, res = args.experimento, config.RESULTS / RESULTADOS.get(args.experimento, "")
+    exp, res = args.experimento, config.RESULTS / RESULTADOS[args.experimento]
     if exp == "10":
         from pipeline.experimentos import comportamiento
         if not TABLA_10.exists():
@@ -62,29 +65,34 @@ def train(args):
         m = tipos_sala.train(TABLAS_20, config.MODELS, res, k=args.k)
         print(f"[20] {m['salas']} salas · k = {m['k']} · silueta {m['silueta']:.3f} · estabilidad {m['estabilidad']:.2f} · "
               + ", ".join(f"{n} {t}" for n, t in m["tamanos"].items()))
-    elif exp == "40":
+    elif exp == "30":
+        from pipeline.experimentos import riesgo
+        _exigir(CATALOGO_30, "catálogo de salas del corte A")
+        m = riesgo.train(CATALOGO_30, VISITAS_30, config.MODELS, res)
+        print(f"[30] {m['salas']} salas · {m['visitas']:,} visitas · {m['muertes']} muertes · Brier CV {m['brier_cv']:.4f} · "
+              f"test {m['brier_test']:.4f} (referencia {m['referencia_global']['brier_test']:.4f})")
+    else:
         from pipeline.experimentos import permanencia
         _exigir(DATASET_40, "dataset de supervivencia del corte A")
         m = permanencia.train(DATASET_40, config.MODELS, res)
         mejor = next(f for f in m["c_index_lopo"] if f["modelo"] == m["mejor_lopo"])
         print(f"[40] {m['visitas']:,} visitas · {m['censura']:.1%} censuradas · mejor en LOPO: {m['mejor_lopo']} "
               f"(C-index medio {mejor['media_lopo']:.4f})")
-    else:
-        raise SystemExit("El experimento 30 solo está como notebook (notebooks/30_riesgo_de_muerte.ipynb).")
     print(f"     modelo -> {config.MODELS} · métricas -> {res}")
 
 
 def predict(args):
     exp = args.experimento
-    if exp == "30":
-        raise SystemExit("El experimento 30 solo está como notebook (notebooks/30_riesgo_de_muerte.ipynb).")
-    modulo = {"10": "comportamiento", "20": "tipos_sala", "40": "permanencia"}[exp]
+    modulo = {"10": "comportamiento", "20": "tipos_sala", "30": "riesgo", "40": "permanencia"}[exp]
     mod = __import__(f"pipeline.experimentos.{modulo}", fromlist=[modulo])
     modelo = config.MODELS / f"{RESULTADOS[exp]}.joblib"
     if not modelo.exists():
         raise SystemExit(f"No hay modelo guardado: ejecuta antes `python -m pipeline.cli train {exp}`.")
-    defecto = {"10": TABLA_10, "20": TABLA_20, "40": DATASET_40}[exp]
-    tabla = _leer(args.entrada or defecto)
+    if exp == "30" and not args.entrada:
+        tabla = mod.tabla_salas(CATALOGO_30, VISITAS_30).reset_index()
+    else:
+        defecto = {"10": TABLA_10, "20": TABLA_20, "40": DATASET_40}[exp]
+        tabla = _leer(args.entrada or defecto)
     if exp == "10" and not args.todas:
         tabla = mod.combate(tabla)
     pred = mod.predict(modelo, tabla)
@@ -95,6 +103,8 @@ def predict(args):
     columna = {"10": "estilo", "20": "tipo_sala"}.get(exp)
     if columna:
         print(pred[columna].value_counts().to_string())
+    elif exp == "30":
+        print(pred.nlargest(10, "prob_muerte")[["scene", "map_zone", "prob_muerte"]].round(3).to_string(index=False))
     else:
         print(pred[["riesgo", "t_mediano_salida_s", "prob_salida_30s"]].describe().round(3).to_string())
 
