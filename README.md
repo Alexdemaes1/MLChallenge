@@ -78,13 +78,23 @@ Todos los notebooks tienen la misma estructura:
 
 ## Cómo reproducirlo
 
-Requiere Python 3.12 o posterior.
+Requiere **Python 3.12 o 3.13**: con 3.14 o posterior algunas de las librerías fijadas no se instalan.
 
 ```bash
 git clone https://github.com/Alexdemaes1/MLChallenge.git
 cd MLChallenge
 python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+En Windows (PowerShell):
+
+```powershell
+git clone https://github.com/Alexdemaes1/MLChallenge.git
+cd MLChallenge
+py -3.12 -m venv .venv
+.venv\Scripts\Activate.ps1          # si PowerShell lo bloquea: Set-ExecutionPolicy -Scope Process Bypass
 pip install -r requirements.txt
 ```
 
@@ -112,8 +122,13 @@ python -m pipeline.cli train 10           # entrena y guarda modelo (models/) y 
 python -m pipeline.cli train 20
 python -m pipeline.cli train 40
 python -m pipeline.cli predict 10         # predice con el modelo guardado; --entrada <tabla> para otra tabla
-python -m pipeline.cli predict 40 --entrada mis_visitas.csv --salida predicciones.csv
+python -m pipeline.cli predict 20
+python -m pipeline.cli predict 40
 ```
+
+Toda la pipeline tarda unos 2 minutos. `train` vuelve a escribir las métricas de `results/`, que deben salir idénticas a las versionadas: después, `git status` no debe mostrar cambios. `predict` deja sus predicciones en `results/<experimento>/predicciones.csv`, que no se versiona.
+
+> **Aviso sobre el experimento 40.** El modelo final es un Random Survival Forest de 200 árboles sin límite de profundidad: `train 40` guarda en `models/` un fichero de unos **7 GB**, y `train 40`, `predict 40` y la sección 5.1 del notebook 40 necesitan unos **8 GB de RAM** libres.
 
 Qué devuelve `predict` en cada experimento:
 - **10:** el estilo de juego de cada ventana de 10 s.
