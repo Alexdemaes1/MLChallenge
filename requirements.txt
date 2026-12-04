@@ -25,5 +25,5 @@ seaborn
 jupyter
 ipykernel
 
-# Opcional: solo la sección 5 del notebook 30 (búsqueda con AutoGluon). La pipeline no lo usa.
+# Opcional: solo la sección 4.4 del notebook 30 (búsqueda con AutoGluon), que lo instala si falta. La pipeline no lo usa.
 # autogluon.tabular[lightgbm,catboost,xgboost]==1.6.3

@@ -63,10 +63,10 @@ Las cifras de experimentos con cortes distintos no se comparan entre sí.
 │   ├── 20_tipos_de_sala.ipynb
 │   ├── 30_riesgo_de_muerte.ipynb
 │   └── 40_permanencia_en_sala.ipynb
-├── pipeline/                  los experimentos 10, 20 y 40 como proceso estándar (build · train · predict)
+├── pipeline/                  los cuatro experimentos como proceso estándar (build · train · predict)
 │   ├── cli.py
 │   ├── config.py
-│   └── experimentos/          comportamiento.py · tipos_sala.py · permanencia.py
+│   └── experimentos/          comportamiento.py · tipos_sala.py · riesgo.py · permanencia.py
 ├── results/                   métricas y figuras de cada experimento
 ├── models/                    modelos que guarda la pipeline (no se versionan)
 └── docs/                      informe en PDF, datos.md y experimentos.md
@@ -107,22 +107,24 @@ Se abren con `jupyter lab notebooks/` y se leen en orden numérico. Cada uno ind
 | `00_ETL_HKTelemetry` | La ETL desde las sesiones en bruto, solo el equipo: los datos en bruto no están anonimizados. Su salida ya está en `data/processed/`. La sección 9 (mapa de tablas) sí se ejecuta en local. |
 | `10_comportamiento` | Sí. |
 | `20_tipos_de_sala` | Sí. Las cifras coinciden con la ejecución original. |
-| `30_riesgo_de_muerte` | No. Parte de tablas del autor que no están en el repositorio; se entrega con las salidas de su ejecución original (02/12/2026). |
+| `30_riesgo_de_muerte` | Sí, en unos 3 minutos. Las salidas guardadas son las del autor en Colab; en Windows cambian XGBoost del experimento 1 y AutoGluon, no el modelo que va al informe, como explica su sección 2. |
 | `40_permanencia_en_sala` | Sí. Con scikit-survival 0.26 todo coincide salvo una configuración de la sección 4.2, como explica su ficha. |
 
-Las semillas están fijadas (42). La sección 5 del notebook 30 usa AutoGluon, que es opcional y está comentado en `requirements.txt`.
+Las semillas están fijadas (42). La sección 4.4 del notebook 30 usa AutoGluon: su primera celda lo instala si falta (`requirements.txt` lo deja comentado porque la pipeline no lo usa).
 
 ### Pipeline
 
-`pipeline/` reproduce las transformaciones y los modelos de los notebooks 10, 20 y 40 como comandos:
+`pipeline/` reproduce las transformaciones y el modelo principal de cada notebook como comandos:
 
 ```bash
 python -m pipeline.cli build              # construye las tablas de los experimentos 10 y 20 en data/tablas/
 python -m pipeline.cli train 10           # entrena y guarda modelo (models/) y métricas (results/)
 python -m pipeline.cli train 20
+python -m pipeline.cli train 30
 python -m pipeline.cli train 40
 python -m pipeline.cli predict 10         # predice con el modelo guardado; --entrada <tabla> para otra tabla
 python -m pipeline.cli predict 20
+python -m pipeline.cli predict 30
 python -m pipeline.cli predict 40
 ```
 
@@ -133,9 +135,10 @@ Toda la pipeline tarda unos 2 minutos. `train` vuelve a escribir las métricas d
 Qué devuelve `predict` en cada experimento:
 - **10:** el estilo de juego de cada ventana de 10 s.
 - **20:** el tipo de cada sala.
+- **30:** la probabilidad de morir en una visita a cada sala, con el XGBoost logístico con tipos de enemigo (sin AutoGluon).
 - **40:** el riesgo relativo de cada visita, su tiempo mediano de salida y la probabilidad de haber salido a los 30 s.
 
-`train 10` y `train 20` aceptan `--k` para fijar el número de grupos. El experimento 30 solo está como notebook.
+`train 10` y `train 20` aceptan `--k` para fijar el número de grupos.
 
 ## Resultados guardados
 
@@ -144,7 +147,7 @@ Qué devuelve `predict` en cada experimento:
 | `results/00_datos/` | Figura de la comprobación de la ETL |
 | `results/10_comportamiento/` | `metricas.json`, `perfil_estilos.csv` y figuras del notebook |
 | `results/20_tipos_de_sala/` | `metricas.json`, `tipo_por_sala.csv` y figuras del notebook |
-| `results/30_riesgo_de_muerte/` | `metricas.json` y `brier_mae_test.csv` copiados de las salidas del notebook, y una figura que resume su tabla final |
+| `results/30_riesgo_de_muerte/` | `metricas.json` de la pipeline, `brier_mae_test.csv` con la tabla final del notebook y una figura que la resume |
 | `results/40_permanencia_en_sala/` | `metricas.json`, `c_index_lopo.csv` y figuras del notebook |
 
-Las figuras de `results/*/figuras/` son las de los notebooks. El nombre de cada fichero empieza por el número de la sección del notebook de la que sale.
+Las figuras de `results/*/figuras/` son las de los notebooks, y el nombre de cada fichero empieza por el número de la sección de la que sale. La excepción es la del experimento 30, que se dibujó a partir de la tabla final de su notebook.
