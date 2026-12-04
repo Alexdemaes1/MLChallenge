@@ -66,7 +66,7 @@ Los experimentos 20, 30 y 40 no parten directamente de la salida de la ETL. Part
 |---|---|---|---|---|
 | 10 | B | `data/processed/`: `frames`, `inputs` y `events` de cada sesión | Salida directa de la ETL. Las ventanas de 10 s se construyen en el notebook y con `python -m pipeline.cli build` | ventana de 10 s · 5.748 (4.918 de combate, de 1.661 visitas a 301 salas) |
 | 20 | A | `data/corte_A/hk_tablas_limpias/`: `visits.csv`, `salas_catalogo.csv`, `rooms.csv` | Tablas limpiadas por Rodrigo. El proceso está en `informe_limpieza.md` y las columnas, en `diccionario.csv`. Usa las visitas con `valid = True` | sala con ≥ 3 visitas · 237 (2.515 visitas válidas) |
-| 30 | A | Catálogo de salas y enemigos y tabla de visitas exportados por Carles | Exportaciones de Carles del corte A, con una versión anterior del catálogo de salas. **No están en el repositorio**: su notebook se entrega con las salidas originales | sala · 325 (2.700 visitas válidas, 82 muertes) |
+| 30 | A | `data/corte_A/salas_hktelemetry/` (`rooms.csv`, `room_enemies.csv`) y `data/corte_A/hk_tablas_ligeras/visits.csv` | Catálogo de salas y enemigos que exportó Carles con `scene_features.py` (incluido en la carpeta) y visitas del corte A. Usa las visitas válidas de las salas jugables del catálogo | sala · 325 (2.700 visitas válidas, 82 muertes) |
 | 40 | A | `data/corte_A/dataset_S8_supervivencia_sala.csv` | Construida por Christian cruzando visitas, catálogo de salas y jugadores del corte A, con las visitas de duración positiva. Se usa tal cual | visita · 2.763 (44 columnas) |
 
 **Por qué no cuadran los recuentos de visitas.** Cada experimento aplica su propio criterio de visita válida sobre las mismas 2.832 visitas del corte A:

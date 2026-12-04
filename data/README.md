@@ -32,6 +32,8 @@ data/
 │                                     session.json y estado de la partida al empezar y al acabar
 └── corte_A/                          tablas congeladas del corte A
     ├── hk_tablas_limpias/            visitas, salas, catálogo de salas y enemigos (experimento 20)
+    ├── salas_hktelemetry/            catálogo de salas y enemigos del experimento 30, y scene_features.py, que lo genera
+    ├── hk_tablas_ligeras/visits.csv  visitas del experimento 30: sala, si es válida y si acabó en muerte
     └── dataset_S8_supervivencia_sala.csv    una fila por visita jugable (experimento 40)
 ```
 

@@ -139,9 +139,9 @@ Métricas y tipo de cada sala: [`results/20_tipos_de_sala/`](../results/20_tipos
 
 ## 30 · Riesgo de muerte por sala
 
-*Autor: Carles Gozalbes · corte A · notebook [`30_riesgo_de_muerte.ipynb`](../notebooks/30_riesgo_de_muerte.ipynb) · solo notebook*
+*Autor: Carles Gozalbes · corte A · notebook [`30_riesgo_de_muerte.ipynb`](../notebooks/30_riesgo_de_muerte.ipynb) · pipeline: `train 30`, `predict 30`*
 
-> Las tablas de partida de este experimento son exportaciones del autor que no están en el repositorio. El notebook se entrega con las salidas de su ejecución original (02/12/2026) y no tiene versión en la pipeline.
+> La pipeline reproduce el modelo que el informe da como resultado (XGBoost logístico con tipos de enemigo) con las mismas cifras: Brier 0,0233 en validación cruzada y 0,0278 en test. La búsqueda entre los 17 candidatos y AutoGluon solo están en el notebook.
 
 **Pregunta e hipótesis.** El diseñador quiere saber si se ha pasado de difícil en una sala. La hipótesis es que la zona y los enemigos de una sala permiten anticipar su tasa de muerte.
 
@@ -181,7 +181,7 @@ Con pocas salas y un objetivo casi siempre igual a cero, se limita la complejida
 
 **Límites.** La herramienta sirve hoy para **ordenar salas por riesgo**, no para dar una probabilidad fiable de una sala concreta.
 
-Métricas copiadas de las salidas del notebook: [`results/30_riesgo_de_muerte/`](../results/30_riesgo_de_muerte/).
+Métricas de la pipeline y tabla final del notebook: [`results/30_riesgo_de_muerte/`](../results/30_riesgo_de_muerte/).
 
 ---
 
