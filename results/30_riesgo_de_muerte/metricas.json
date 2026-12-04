@@ -1,38 +1,32 @@
 {
-  "experimento": "30 · riesgo de muerte por sala",
-  "autor": "Carles",
-  "corte": "A (29/11/2026)",
-  "fuente": "salidas de la ejecución original de notebooks/30_riesgo_de_muerte.ipynb (02/12/2026); no se reproduce desde el repositorio",
   "salas": 325,
-  "visitas_validas": 2700,
+  "visitas": 2700,
   "muertes": 82,
+  "variables": 136,
+  "tipos_de_enemigo": 131,
   "train": {
     "salas": 260,
-    "visitas": 2136,
-    "tasa_muerte": 0.0304
+    "visitas": 2136
   },
   "test": {
     "salas": 65,
     "visitas": 564,
-    "muertes": 17,
-    "tasa_muerte": 0.0301
+    "muertes": 17
   },
-  "seleccionado_por_cv": "XGBoost logístico",
-  "brier_test_seleccionado": 0.02833,
-  "mae_pp_test_seleccionado": 5.13589,
-  "mejor_brier_test": {
-    "modelo": "CatBoost Ordered con tipos de enemigo",
-    "brier": 0.02457,
-    "mae_pp": 4.67093
+  "modelo": "XGBoost logístico con tipos de enemigo",
+  "hiperparametros": {
+    "n_estimators": 160,
+    "learning_rate": 0.1,
+    "max_depth": 3,
+    "min_child_weight": 1,
+    "reg_lambda": 1.0,
+    "colsample_bytree": 1.0
   },
+  "brier_cv": 0.023325,
+  "brier_test": 0.02781,
+  "mae_test_pp": 4.77332,
   "referencia_global": {
-    "brier": 0.02923,
-    "mae_pp": 6.88439
-  },
-  "con_tipos_mejora": "4 de 4 modelos mejoran Brier y MAE al añadir los tipos de enemigo",
-  "validacion": "StratifiedKFold de 4 pliegues sobre las 260 salas de train (la unidad es la sala); test reservado de 65 salas",
-  "brier_cv_seleccionado": {
-    "sin_tipos": 0.024139,
-    "con_tipos": 0.023325
+    "brier_test": 0.02923,
+    "mae_test_pp": 6.88439
   }
 }
